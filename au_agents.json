@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T15:00:50Z",
-  "from": "2026-11-15",
-  "to": "2026-11-28",
+  "generated": "2026-11-29T14:34:58Z",
+  "from": "2026-11-16",
+  "to": "2026-11-29",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -636,6 +636,11 @@
   },
   "campaigns": {
     "Accident Management": {
+      "2026-11-29": {
+        "in": 5,
+        "ans": 5,
+        "aband": 0
+      },
       "2026-11-28": {
         "in": 1,
         "ans": 0,
@@ -700,11 +705,6 @@
         "in": 13,
         "ans": 11,
         "aband": 2
-      },
-      "2026-11-15": {
-        "in": 1,
-        "ans": 1,
-        "aband": 0
       }
     },
     "Alex Harrison": {
@@ -762,6 +762,13 @@
   },
   "queues": {
     "Accident Management": {
+      "2026-11-29": {
+        "UK-Accident-Management": {
+          "in": 5,
+          "ans": 5,
+          "aband": 0
+        }
+      },
       "2026-11-28": {
         "ResolveClaimsGroup": {
           "in": 1,
@@ -1056,13 +1063,6 @@
           "in": 1,
           "ans": 0,
           "aband": 1
-        }
-      },
-      "2026-11-15": {
-        "UK-Accident-Management": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
         }
       }
     },
