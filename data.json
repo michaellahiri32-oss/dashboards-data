@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-11-30T19:10:02+00:00",
+  "updated": "2026-11-30T19:20:04+00:00",
   "period": {
     "day": "2026-11-30",
     "month": "2026-11"
@@ -461,8 +461,8 @@
       "id": "daniel-gee",
       "leadsToday": 8,
       "leadsMonth": 80,
-      "callsToday": 216,
-      "callsMonth": 1912,
+      "callsToday": 217,
+      "callsMonth": 1913,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -470,7 +470,7 @@
       "byMonth": {
         "2026-11": {
           "leads": 80,
-          "calls": 1912,
+          "calls": 1913,
           "wind": 6,
           "pi": 7,
           "weLeads": 9,
@@ -532,7 +532,7 @@
       "byDay": {
         "2026-11-30": {
           "leads": 8,
-          "calls": 216,
+          "calls": 217,
           "wind": 0,
           "pi": 0
         },
