@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T21:01:57Z",
-  "from": "2026-11-16",
-  "to": "2026-11-29",
+  "generated": "2026-11-30T08:01:19Z",
+  "from": "2026-11-17",
+  "to": "2026-11-30",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -23,6 +23,32 @@
   ],
   "agents": {
     "Alex Harrison": {
+      "2026-11-30": {
+        "logon": "08:53",
+        "logonUk": "21:53",
+        "logoff": "17:01",
+        "logoffUk": "06:01",
+        "loggedMin": 488,
+        "breakMin": 15,
+        "lunchMin": 0,
+        "wrapMin": 7,
+        "talkMin": 53,
+        "calls": 15,
+        "pauses": [
+          {
+            "type": "Comfort break",
+            "start": "11:16",
+            "startUk": "00:16",
+            "durMin": 8
+          },
+          {
+            "type": "Comfort break",
+            "start": "15:04",
+            "startUk": "04:04",
+            "durMin": 7
+          }
+        ]
+      },
       "2026-11-27": {
         "logon": "08:54",
         "logonUk": "21:54",
@@ -232,35 +258,35 @@
             "durMin": 3
           }
         ]
-      },
-      "2026-11-16": {
-        "logon": "08:52",
-        "logonUk": "21:52",
-        "logoff": "17:01",
-        "logoffUk": "06:01",
-        "loggedMin": 490,
-        "breakMin": 13,
-        "lunchMin": 0,
-        "wrapMin": 17,
-        "talkMin": 49,
-        "calls": 17,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "13:15",
-            "startUk": "02:15",
-            "durMin": 4
-          },
-          {
-            "type": "Comfort break",
-            "start": "14:30",
-            "startUk": "03:30",
-            "durMin": 9
-          }
-        ]
       }
     },
     "Andrew Aremu": {
+      "2026-11-30": {
+        "logon": "10:53",
+        "logonUk": "23:53",
+        "logoff": "17:14",
+        "logoffUk": "06:14",
+        "loggedMin": 381,
+        "breakMin": 74,
+        "lunchMin": 0,
+        "wrapMin": 0,
+        "talkMin": 2,
+        "calls": 2,
+        "pauses": [
+          {
+            "type": "Comfort break",
+            "start": "12:49",
+            "startUk": "01:49",
+            "durMin": 13
+          },
+          {
+            "type": "Break",
+            "start": "14:30",
+            "startUk": "03:30",
+            "durMin": 60
+          }
+        ]
+      },
       "2026-11-27": {
         "logon": "10:53",
         "logonUk": "23:53",
@@ -487,44 +513,6 @@
             "durMin": 136
           }
         ]
-      },
-      "2026-11-16": {
-        "logon": "10:55",
-        "logonUk": "23:55",
-        "logoff": "19:01",
-        "logoffUk": "08:01",
-        "loggedMin": 486,
-        "breakMin": 84,
-        "lunchMin": 0,
-        "wrapMin": 6,
-        "talkMin": 13,
-        "calls": 9,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "11:50",
-            "startUk": "00:50",
-            "durMin": 7
-          },
-          {
-            "type": "Comfort break",
-            "start": "13:50",
-            "startUk": "02:50",
-            "durMin": 3
-          },
-          {
-            "type": "Break",
-            "start": "15:18",
-            "startUk": "04:18",
-            "durMin": 68
-          },
-          {
-            "type": "Comfort break",
-            "start": "18:54",
-            "startUk": "07:54",
-            "durMin": 7
-          }
-        ]
       }
     },
     "Simon Warren": {
@@ -636,6 +624,11 @@
   },
   "campaigns": {
     "Accident Management": {
+      "2026-11-30": {
+        "in": 6,
+        "ans": 3,
+        "aband": 3
+      },
       "2026-11-29": {
         "in": 5,
         "ans": 5,
@@ -700,14 +693,14 @@
         "in": 10,
         "ans": 7,
         "aband": 3
-      },
-      "2026-11-16": {
-        "in": 13,
-        "ans": 11,
-        "aband": 2
       }
     },
     "Alex Harrison": {
+      "2026-11-30": {
+        "in": 4,
+        "ans": 4,
+        "aband": 0
+      },
       "2026-11-27": {
         "in": 9,
         "ans": 9,
@@ -752,16 +745,28 @@
         "in": 7,
         "ans": 7,
         "aband": 0
-      },
-      "2026-11-16": {
-        "in": 6,
-        "ans": 6,
-        "aband": 0
       }
     }
   },
   "queues": {
     "Accident Management": {
+      "2026-11-30": {
+        "ResolveClaimsGroup": {
+          "in": 2,
+          "ans": 2,
+          "aband": 0
+        },
+        "WAclaimsgrou-Firths": {
+          "in": 3,
+          "ans": 0,
+          "aband": 3
+        },
+        "UK-Accident-Management": {
+          "in": 1,
+          "ans": 1,
+          "aband": 0
+        }
+      },
       "2026-11-29": {
         "UK-Accident-Management": {
           "in": 5,
@@ -1042,31 +1047,21 @@
           "ans": 3,
           "aband": 0
         }
-      },
-      "2026-11-16": {
-        "UK-Accident-Management": {
-          "in": 2,
-          "ans": 2,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 8,
-          "ans": 7,
-          "aband": 1
-        },
+      }
+    },
+    "Alex Harrison": {
+      "2026-11-30": {
         "ResolveClaimsGroup": {
           "in": 2,
           "ans": 2,
           "aband": 0
         },
-        "WAclaimsgrou-Firths": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
+        "Resolve-Law-Physio": {
+          "in": 2,
+          "ans": 2,
+          "aband": 0
         }
-      }
-    },
-    "Alex Harrison": {
+      },
       "2026-11-27": {
         "ResolveClaimsGroup": {
           "in": 4,
@@ -1265,23 +1260,6 @@
           "aband": 0
         },
         "ResolveClaimsGroup": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
-        }
-      },
-      "2026-11-16": {
-        "Keep-Driving-INB": {
-          "in": 3,
-          "ans": 3,
-          "aband": 0
-        },
-        "Resolve-Law-Physio": {
-          "in": 2,
-          "ans": 2,
-          "aband": 0
-        },
-        "WAClaimsGroupWALAW": {
           "in": 1,
           "ans": 1,
           "aband": 0
