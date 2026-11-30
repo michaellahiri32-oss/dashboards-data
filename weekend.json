@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T13:17:54Z",
+  "generated": "2026-11-30T09:03:14Z",
   "from": "2026-09-01",
   "rows": [
     {
@@ -57,11 +57,11 @@
     {
       "date": "2026-09-19",
       "dow": "Sat",
-      "spend": 1441.15,
+      "spend": null,
       "calls": 39,
       "instructs": 4,
       "conv": 10.3,
-      "cpi": 360.29,
+      "cpi": null,
       "offered": 36,
       "drops": 0,
       "dropPct": 0.0,
@@ -70,11 +70,11 @@
     {
       "date": "2026-09-20",
       "dow": "Sun",
-      "spend": 2979.13,
+      "spend": null,
       "calls": 78,
       "instructs": 8,
       "conv": 10.3,
-      "cpi": 372.39,
+      "cpi": null,
       "offered": 77,
       "drops": 2,
       "dropPct": 2.6,
@@ -317,15 +317,28 @@
     {
       "date": "2026-11-28",
       "dow": "Sat",
-      "spend": null,
-      "calls": 6,
-      "instructs": 0,
-      "conv": 0.0,
-      "cpi": null,
-      "offered": 0,
-      "drops": 0,
-      "dropPct": null,
-      "staff": 0
+      "spend": 5438.79,
+      "calls": 136,
+      "instructs": 8,
+      "conv": 5.9,
+      "cpi": 679.85,
+      "offered": 128,
+      "drops": 19,
+      "dropPct": 14.8,
+      "staff": 3
+    },
+    {
+      "date": "2026-11-29",
+      "dow": "Sun",
+      "spend": 14368.54,
+      "calls": 478,
+      "instructs": 13,
+      "conv": 2.7,
+      "cpi": 1105.27,
+      "offered": 474,
+      "drops": 106,
+      "dropPct": 22.4,
+      "staff": 3
     }
   ]
 }
