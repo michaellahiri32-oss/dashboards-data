@@ -1,11 +1,11 @@
 {
   "day": "2026-12-01",
-  "calls": 184,
-  "instructs": 3,
+  "calls": 201,
+  "instructs": 4,
   "dropped": 1,
-  "droppedPct": 0.56,
-  "spend": 1933.67,
-  "cpi": 644.56,
+  "droppedPct": 0.51,
+  "spend": 2532.16,
+  "cpi": 633.04,
   "history": {
     "2026-10-03": {
       "calls": 39,
@@ -32,7 +32,7 @@
       "droppedPct": 1.17
     },
     "2026-10-06": {
-      "calls": 190,
+      "calls": 189,
       "instructs": 14,
       "spend": 5615.63,
       "cpi": 401.12,
@@ -200,12 +200,12 @@
       "droppedPct": 7.91
     },
     "2026-10-27": {
-      "calls": 313,
+      "calls": 312,
       "instructs": 13,
       "spend": 8771.31,
       "cpi": 674.72,
       "dropped": 21,
-      "droppedPct": 6.82
+      "droppedPct": 6.84
     },
     "2026-10-28": {
       "calls": 274,
@@ -464,12 +464,12 @@
       "droppedPct": 14.84
     },
     "2026-11-29": {
-      "calls": 478,
+      "calls": 479,
       "instructs": 13,
       "spend": 14404.31,
       "cpi": 1108.02,
-      "dropped": 106,
-      "droppedPct": 22.36
+      "dropped": 107,
+      "droppedPct": 22.53
     },
     "2026-11-30": {
       "calls": 1554,
@@ -480,12 +480,12 @@
       "droppedPct": 22.3
     },
     "2026-12-01": {
-      "calls": 184,
-      "instructs": 3,
-      "spend": 1933.67,
-      "cpi": 644.56,
+      "calls": 201,
+      "instructs": 4,
+      "spend": 2532.16,
+      "cpi": 633.04,
       "dropped": 1,
-      "droppedPct": 0.56
+      "droppedPct": 0.51
     }
   },
   "hourly": {
@@ -502,7 +502,7 @@
         1,
         84,
         77,
-        19,
+        36,
         0,
         0,
         0,
@@ -528,7 +528,7 @@
         0,
         2,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -607,7 +607,7 @@
         0,
         0,
         0,
-        27,
+        28,
         66,
         81,
         94,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-01T11:17:03+00:00",
-    "spend_asof": "2026-12-01T11:17:03+00:00",
-    "spend_updated": "2026-12-01T10:55:57Z",
+    "connex": "2026-12-01T11:32:34+00:00",
+    "spend_asof": "2026-12-01T11:32:34+00:00",
+    "spend_updated": "2026-12-01T11:29:40Z",
     "spend_latest_day": "2026-12-01"
   },
-  "built": "2026-12-01T11:17:03+00:00"
+  "built": "2026-12-01T11:32:34+00:00"
 }
