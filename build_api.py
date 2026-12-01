@@ -40,6 +40,7 @@ PIOPP_FROM    = "2026-10-19"
 # ---- these MUST mirror build_report_api.py ----
 SALE_TRANSFER_NUMBERS = {"447438475625", "447436471637"}
 SALE_EXCLUDE_NUMBERS  = {"447423588163", "447340003433", "447827418179", "447415162223"}
+SALE_EXCLUDE_DATED   = { "2026-12-01": {"447565082049"} }   # H&R sent in error on that date only; future days/occurrences count
 FORCE_HR              = {"447432154233"}
 DEDUP_EXEMPT          = {"447508635441"}
 AGENT_REASSIGN        = {"447727606730": "James Bridgwood", "447870407370": "Mel Abbott", "447793292655": "Daniel Gee", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
@@ -174,7 +175,7 @@ def main():
             "inbound": it.get("direction") == INBOUND_VALUE,
             "ph": tels[0] if tels else "",
             "match": next((t for t in tels if t in SALE_TRANSFER_NUMBERS), None),
-            "excl": any(t in SALE_EXCLUDE_NUMBERS for t in tels),
+            "excl": any(t in SALE_EXCLUDE_NUMBERS for t in tels) or any(t in SALE_EXCLUDE_DATED.get(dt.date().isoformat(), ()) for t in tels),
             "agent": users.get(it.get("user_id"), ""),
             "lead": 0, "dup": 0, "wind": 0, "wdup": 0, "pi": 0,
         })
