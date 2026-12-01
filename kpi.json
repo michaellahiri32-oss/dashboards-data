@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T16:47:45Z",
+  "generated": "2026-12-01T17:03:04Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-01"
@@ -9,8 +9,8 @@
       "m": "2026-06",
       "label": "Jun 26",
       "instructs": 106,
-      "inbound": 3565,
-      "inbound_shift": 3610,
+      "inbound": 3566,
+      "inbound_shift": 3611,
       "abandons": 43,
       "spend": 78172.0,
       "weeks": [
@@ -31,8 +31,8 @@
           "start": "2026-06-15",
           "end": "2026-06-20",
           "instructs": 22,
-          "inbound": 1002,
-          "inbound_shift": 1012,
+          "inbound": 1003,
+          "inbound_shift": 1013,
           "abandons": 7,
           "spend": null
         },
@@ -339,8 +339,8 @@
       "m": "2026-11",
       "label": "Nov 26",
       "instructs": 450,
-      "inbound": 12163,
-      "inbound_shift": 12250,
+      "inbound": 12164,
+      "inbound_shift": 12251,
       "abandons": 1462,
       "spend": 328677.94,
       "weeks": [
@@ -372,8 +372,8 @@
           "start": "2026-11-09",
           "end": "2026-11-15",
           "instructs": 96,
-          "inbound": 1625,
-          "inbound_shift": 1625,
+          "inbound": 1626,
+          "inbound_shift": 1626,
           "abandons": 85,
           "spend": 68587.6
         },
@@ -415,22 +415,22 @@
     {
       "m": "2026-12",
       "label": "Dec 26",
-      "instructs": 20,
-      "inbound": 666,
-      "inbound_shift": 667,
+      "instructs": 21,
+      "inbound": 691,
+      "inbound_shift": 692,
       "abandons": 15,
-      "spend": 8882.22,
+      "spend": 9452.53,
       "weeks": [
         {
           "m": "2026-12:2026-11-30",
           "label": "1 Dec",
           "start": "2026-12-01",
           "end": "2026-12-01",
-          "instructs": 20,
-          "inbound": 666,
-          "inbound_shift": 667,
+          "instructs": 21,
+          "inbound": 691,
+          "inbound_shift": 692,
           "abandons": 15,
-          "spend": 8882.22
+          "spend": 9452.53
         }
       ]
     }
