@@ -105,6 +105,7 @@ SALE_TRANSFER = "Transferred - UK"
 # ---- standing corrections (ported verbatim from the report) ----
 SALE_TRANSFER_NUMBERS = {"447438475625", "447436471637"}
 SALE_EXCLUDE_NUMBERS  = {"447423588163", "447340003433", "447827418179", "447415162223"}
+SALE_EXCLUDE_DATED   = { "2026-12-01": {"447565082049"} }   # H&R sent in error on that date only; future days/occurrences count
 FORCE_HR              = {"447432154233"}
 DEDUP_EXEMPT          = {"447508635441"}
 AGENT_REASSIGN        = {"447727606730": "James Bridgwood", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
@@ -727,7 +728,8 @@ def main():
         shift_ev.append([uk["date"], uk["hour"]])
         tels = cache.get(it.get("customer_id"), []) if outcome in (SALE_HIRE, SALE_TRANSFER) else []
         match = next((t for t in tels if t in SALE_TRANSFER_NUMBERS), None)
-        excl = any(t in SALE_EXCLUDE_NUMBERS for t in tels) or (it.get("id") in EXCLUDE_CALL_IDS)
+        excl = any(t in SALE_EXCLUDE_NUMBERS for t in tels) or (it.get("id") in EXCLUDE_CALL_IDS) \
+               or any(t in SALE_EXCLUDE_DATED.get(uk["date"], ()) for t in tels)
         recs.append({"date": uk["date"], "hour": uk["hour"], "minute": uk["minute"],
                      "dir": "in" if it.get("direction") == "inbound" else "out",
                      "outcome": outcome, "match": match, "excl": excl, "ms": uk["ms"],
