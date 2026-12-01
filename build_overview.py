@@ -41,6 +41,7 @@ SALE_HIRE            = "Hire & Repair - UK"
 SALE_TRANSFER        = "Transferred - UK"
 SALE_TRANSFER_NUMBERS = {"447438475625", "447436471637"}
 SALE_EXCLUDE_NUMBERS  = {"447423588163", "447340003433", "447827418179", "447415162223"}
+SALE_EXCLUDE_DATED   = { "2026-12-01": {"447565082049"} }   # H&R sent in error on that date only; future days/occurrences count
 ABANDON_ID    = "100aeb42-7c9a-443c-8aa9-d850f14fd1d1"   # "Inbound Abandon" (not in /selectable)
 # in-shift windows for the dropped-call rate. Date-versioned via build_report_api.SHIFTS
 # so each day uses the pattern in force then (history unaffected by later changes).
@@ -231,7 +232,7 @@ def main():
             "outcome": outcome,
             "ph": ph,
             "match": next((t for t in tels if t in SALE_TRANSFER_NUMBERS), None),
-            "excl": any(t in SALE_EXCLUDE_NUMBERS for t in tels),
+            "excl": any(t in SALE_EXCLUDE_NUMBERS for t in tels) or any(t in SALE_EXCLUDE_DATED.get(d.isoformat(), ()) for t in tels),
             "sale": 0, "hrdup": 0,
         })
 
