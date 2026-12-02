@@ -1,8 +1,8 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-01T21:00:03+00:00",
+  "updated": "2026-12-02T08:00:01+00:00",
   "period": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "month": "2026-12"
   },
   "months": [
@@ -18,9 +18,9 @@
     {
       "name": "James Bridgwood",
       "id": "james-bridgwood",
-      "leadsToday": 7,
+      "leadsToday": 0,
       "leadsMonth": 7,
-      "callsToday": 131,
+      "callsToday": 0,
       "callsMonth": 131,
       "windToday": 0,
       "windMonth": 0,
@@ -110,13 +110,13 @@
     {
       "name": "Peter Brunker",
       "id": "peter-brunker",
-      "leadsToday": 6,
+      "leadsToday": 0,
       "leadsMonth": 6,
-      "callsToday": 174,
+      "callsToday": 0,
       "callsMonth": 174,
-      "windToday": 2,
+      "windToday": 0,
       "windMonth": 2,
-      "piToday": 1,
+      "piToday": 0,
       "piMonth": 1,
       "byMonth": {
         "2026-12": {
@@ -192,9 +192,9 @@
     {
       "name": "Daniel Gee",
       "id": "daniel-gee",
-      "leadsToday": 5,
+      "leadsToday": 0,
       "leadsMonth": 5,
-      "callsToday": 113,
+      "callsToday": 0,
       "callsMonth": 113,
       "windToday": 0,
       "windMonth": 0,
@@ -263,7 +263,7 @@
         },
         "2026-06": {
           "leads": 21,
-          "calls": 780,
+          "calls": 779,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -284,9 +284,9 @@
     {
       "name": "Gemma Stone",
       "id": "gemma-stone",
-      "leadsToday": 3,
+      "leadsToday": 0,
       "leadsMonth": 3,
-      "callsToday": 174,
+      "callsToday": 0,
       "callsMonth": 174,
       "windToday": 0,
       "windMonth": 0,
@@ -376,11 +376,11 @@
     {
       "name": "Marlon Albohaithi",
       "id": "marlon-albohaithi",
-      "leadsToday": 3,
+      "leadsToday": 0,
       "leadsMonth": 3,
-      "callsToday": 173,
+      "callsToday": 0,
       "callsMonth": 173,
-      "windToday": 1,
+      "windToday": 0,
       "windMonth": 1,
       "piToday": 0,
       "piMonth": 0,
@@ -545,7 +545,7 @@
       "id": "michael-lahiri",
       "leadsToday": 0,
       "leadsMonth": 0,
-      "callsToday": 3,
+      "callsToday": 0,
       "callsMonth": 3,
       "windToday": 0,
       "windMonth": 0,
