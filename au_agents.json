@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T11:03:36Z",
+  "generated": "2026-12-03T11:20:30Z",
   "from": "2026-11-20",
   "to": "2026-12-03",
   "agentNames": [
@@ -631,8 +631,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-03": {
-        "in": 10,
-        "ans": 7,
+        "in": 11,
+        "ans": 8,
         "aband": 3
       },
       "2026-12-02": {
@@ -757,6 +757,11 @@
   "queues": {
     "Accident Management": {
       "2026-12-03": {
+        "UK-Accident-Management": {
+          "in": 4,
+          "ans": 4,
+          "aband": 0
+        },
         "WAclaimsgrou-Firths": {
           "in": 2,
           "ans": 0,
@@ -776,11 +781,6 @@
           "in": 1,
           "ans": 0,
           "aband": 1
-        },
-        "UK-Accident-Management": {
-          "in": 3,
-          "ans": 3,
-          "aband": 0
         }
       },
       "2026-12-02": {
