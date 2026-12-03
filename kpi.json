@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:33:10Z",
+  "generated": "2026-12-03T16:47:54Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-03"
@@ -20,8 +20,8 @@
           "start": "2026-06-09",
           "end": "2026-06-14",
           "instructs": 11,
-          "inbound": 697,
-          "inbound_shift": 698,
+          "inbound": 696,
+          "inbound_shift": 697,
           "abandons": 14,
           "spend": null
         },
@@ -31,8 +31,8 @@
           "start": "2026-06-15",
           "end": "2026-06-20",
           "instructs": 22,
-          "inbound": 1002,
-          "inbound_shift": 1012,
+          "inbound": 1003,
+          "inbound_shift": 1013,
           "abandons": 7,
           "spend": null
         },
@@ -130,8 +130,8 @@
       "m": "2026-08",
       "label": "Aug 26",
       "instructs": 384,
-      "inbound": 3775,
-      "inbound_shift": 4235,
+      "inbound": 3773,
+      "inbound_shift": 4233,
       "abandons": 97,
       "spend": 230840.0,
       "weeks": [
@@ -174,8 +174,8 @@
           "start": "2026-08-17",
           "end": "2026-08-23",
           "instructs": 81,
-          "inbound": 824,
-          "inbound_shift": 928,
+          "inbound": 822,
+          "inbound_shift": 926,
           "abandons": 20,
           "spend": null
         },
@@ -416,9 +416,9 @@
       "m": "2026-12",
       "label": "Dec 26",
       "instructs": 65,
-      "inbound": 2006,
-      "inbound_shift": 2018,
-      "abandons": 44,
+      "inbound": 2023,
+      "inbound_shift": 2035,
+      "abandons": 45,
       "spend": 35153.76,
       "weeks": [
         {
@@ -427,9 +427,9 @@
           "start": "2026-12-01",
           "end": "2026-12-03",
           "instructs": 65,
-          "inbound": 2006,
-          "inbound_shift": 2018,
-          "abandons": 44,
+          "inbound": 2023,
+          "inbound_shift": 2035,
+          "abandons": 45,
           "spend": 35153.76
         }
       ]
