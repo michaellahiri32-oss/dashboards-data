@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T09:03:24Z",
+  "generated": "2026-12-04T09:18:39Z",
   "from": "2026-11-21",
   "to": "2026-12-04",
   "agentNames": [
@@ -631,8 +631,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-04": {
-        "in": 8,
-        "ans": 8,
+        "in": 9,
+        "ans": 9,
         "aband": 0
       },
       "2026-12-03": {
@@ -757,6 +757,11 @@
   "queues": {
     "Accident Management": {
       "2026-12-04": {
+        "UK-Accident-Management": {
+          "in": 3,
+          "ans": 3,
+          "aband": 0
+        },
         "WAClaimsGroupWALAW": {
           "in": 2,
           "ans": 2,
@@ -770,11 +775,6 @@
         "ResolveClaimsGroup": {
           "in": 3,
           "ans": 3,
-          "aband": 0
-        },
-        "UK-Accident-Management": {
-          "in": 2,
-          "ans": 2,
           "aband": 0
         }
       },
