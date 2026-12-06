@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T09:47:59Z",
+  "generated": "2026-12-06T10:03:08Z",
   "from": "2026-09-01",
   "rows": [
     {
@@ -305,13 +305,13 @@
       "date": "2026-11-22",
       "dow": "Sun",
       "spend": 12981.02,
-      "calls": 449,
+      "calls": 448,
       "instructs": 11,
-      "conv": 2.4,
+      "conv": 2.5,
       "cpi": 1180.09,
-      "offered": 439,
+      "offered": 438,
       "drops": 167,
-      "dropPct": 38.0,
+      "dropPct": 38.1,
       "staff": 2
     },
     {
@@ -356,15 +356,15 @@
     {
       "date": "2026-12-06",
       "dow": "Sun",
-      "spend": 1643.63,
-      "calls": 58,
-      "instructs": 1,
-      "conv": 1.7,
-      "cpi": 1643.63,
-      "offered": 58,
+      "spend": 2425.56,
+      "calls": 78,
+      "instructs": 2,
+      "conv": 2.6,
+      "cpi": 1212.78,
+      "offered": 78,
       "drops": 6,
-      "dropPct": 10.3,
-      "staff": 3
+      "dropPct": 7.7,
+      "staff": 4
     }
   ]
 }
