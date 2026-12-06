@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T12:03:03Z",
+  "generated": "2026-12-06T12:17:45Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-06"
@@ -415,7 +415,7 @@
     {
       "m": "2026-12",
       "label": "Dec 26",
-      "instructs": 87,
+      "instructs": 88,
       "inbound": 2478,
       "inbound_shift": 2509,
       "abandons": 67,
@@ -426,7 +426,7 @@
           "label": "1\u20136 Dec",
           "start": "2026-12-01",
           "end": "2026-12-06",
-          "instructs": 87,
+          "instructs": 88,
           "inbound": 2478,
           "inbound_shift": 2509,
           "abandons": 67,
