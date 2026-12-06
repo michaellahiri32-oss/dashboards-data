@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-06T08:10:02+00:00",
+  "updated": "2026-12-06T08:20:02+00:00",
   "period": {
     "day": "2026-12-06",
     "month": "2026-12"
@@ -20,8 +20,8 @@
       "id": "peter-brunker",
       "leadsToday": 0,
       "leadsMonth": 21,
-      "callsToday": 0,
-      "callsMonth": 500,
+      "callsToday": 1,
+      "callsMonth": 501,
       "windToday": 0,
       "windMonth": 4,
       "piToday": 0,
@@ -29,11 +29,11 @@
       "byMonth": {
         "2026-12": {
           "leads": 21,
-          "calls": 500,
+          "calls": 501,
           "wind": 4,
           "pi": 1,
           "weLeads": 4,
-          "weCalls": 47,
+          "weCalls": 48,
           "weWind": 0,
           "wePi": 0
         },
@@ -89,6 +89,12 @@
         }
       },
       "byDay": {
+        "2026-12-06": {
+          "leads": 0,
+          "calls": 1,
+          "wind": 0,
+          "pi": 0
+        },
         "2026-12-05": {
           "leads": 4,
           "calls": 47,
@@ -293,7 +299,7 @@
         },
         "2026-06": {
           "leads": 21,
-          "calls": 422,
+          "calls": 421,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
