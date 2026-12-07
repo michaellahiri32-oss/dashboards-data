@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T10:04:01Z",
+  "generated": "2026-12-07T10:18:17Z",
   "from": "2026-11-24",
   "to": "2026-12-07",
   "agentNames": [
@@ -637,8 +637,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-07": {
-        "in": 8,
-        "ans": 5,
+        "in": 9,
+        "ans": 6,
         "aband": 3
       },
       "2026-12-06": {
@@ -769,8 +769,8 @@
     "Accident Management": {
       "2026-12-07": {
         "UK-Accident-Management": {
-          "in": 1,
-          "ans": 1,
+          "in": 2,
+          "ans": 2,
           "aband": 0
         },
         "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
