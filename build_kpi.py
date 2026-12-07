@@ -14,6 +14,11 @@ MN = ["", "Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec
 # Full monthly Google Ads spend for months the spend sheet doesn't cover (keyed in by hand).
 MANUAL_SPEND = {"2026-06": 78172, "2026-07": 247597, "2026-08": 230840}
 
+# Today is still in progress, so its part-day would drag the current month's figures
+# about all day. Count whole days only: today's numbers land in tomorrow's build.
+# Set to False to go back to counting today as it happens.
+EXCLUDE_TODAY = True
+
 # --- operating hours (mirrors build_report_api) - used for the ON-SHIFT drop rate ---
 def _dow(ds):  # Sun=0 .. Sat=6, matching the report
     y, m, d = map(int, ds.split("-")); return (datetime.date(y, m, d).weekday() + 1) % 7
@@ -38,9 +43,11 @@ def snapshot():
 def main():
     snap, f = snapshot()
     data = snap["data"]   # [date, hour, minute, dir, sale, aband, hrdup]
+    cut = datetime.date.today().isoformat() if EXCLUDE_TODAY else None
     mon = collections.defaultdict(lambda: {"instructs":0, "inbound":0, "abandons":0, "inbound_shift":0})
     for r in data:
         ds = r[0]; hr = r[1]; m = ds[:7]
+        if cut and ds >= cut: continue
         if r[4] == 1 and r[6] == 0: mon[m]["instructs"] += 1       # leads: counted any time
         if r[3] == "in" and 8 <= hr < 20: mon[m]["inbound_shift"] += 1   # inbound within line hours 8am-8pm
         if on_shift(ds, hr):                                        # drop rate: on-shift only
@@ -48,6 +55,7 @@ def main():
             if r[5] == 1:    mon[m]["abandons"] += 1
 
     spend_daily = bra.fetch_spend(bra.SPEND_CSV_URL) or {}
+    if cut: spend_daily = {d: v for d, v in spend_daily.items() if d < cut}
     spend_mon = collections.defaultdict(float)
     for d, v in spend_daily.items(): spend_mon[d[:7]] += v
     earliest = min(spend_daily) if spend_daily else None
@@ -65,6 +73,7 @@ def main():
     wk = collections.defaultdict(lambda: {"instructs":0, "inbound":0, "abandons":0, "inbound_shift":0, "days":set()})
     for r in data:
         ds = r[0]; hr = r[1]; m = ds[:7]
+        if cut and ds >= cut: continue
         yy, mmn, dd = map(int, ds.split("-"))
         monday = (datetime.date(yy, mmn, dd) - datetime.timedelta(days=datetime.date(yy, mmn, dd).weekday())).isoformat()
         b = wk[(m, monday)]
@@ -104,7 +113,7 @@ def main():
                        "weeks": weeks_by_m.get(m, [])})
 
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "range": {"from": bra.CUTOFF_DATE, "to": max(r[0] for r in data)},
+           "range": {"from": bra.CUTOFF_DATE, "to": max((r[0] for r in data if not (cut and r[0] >= cut)), default=bra.CUTOFF_DATE)},
            "months": months}
     with open("kpi.json", "w", encoding="utf-8") as fh:
         json.dump(out, fh, indent=2)
