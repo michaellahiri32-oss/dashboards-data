@@ -13,7 +13,7 @@ your manual spend/overtime/rosters are untouched (they still load from the brows
 Env vars (same as build_api.py): CXM_CLIENT_ID, CXM_SECRET, CXM_TOKEN, CXM_ENDPOINT
 Run:  python build_report_api.py --report "UK-Accident-Management-Call-Report.html"
 """
-import argparse, hashlib, json, os, re, sys, threading, urllib.parse, urllib.request, urllib.error
+import argparse, hashlib, json, os, re, sys, threading, time, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -162,8 +162,18 @@ def make_headers(tok, cxm):
 
 def api_get(E, H, path, params=None):
     url = E + path + ("?" + urllib.parse.urlencode(params) if params else "")
-    with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=90) as r:
-        return json.load(r)
+    last = None
+    for attempt in range(4):                       # retry transient Connex drops within the cycle
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=90) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500: raise          # client error will not fix on retry
+            last = e
+        except Exception as e:
+            last = e                               # reset / timeout / DNS blip -> retry
+        if attempt < 3: time.sleep(3 * (attempt + 1))
+    raise last
 
 def paged(E, H, path, base):
     page = 1
