@@ -14,10 +14,11 @@ MN = ["", "Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec
 # Full monthly Google Ads spend for months the spend sheet doesn't cover (keyed in by hand).
 MANUAL_SPEND = {"2026-06": 78172, "2026-07": 247597, "2026-08": 230840}
 
-# Today is still in progress, so its part-day would drag the current month's figures
-# about all day. Count whole days only: today's numbers land in tomorrow's build.
-# Set to False to go back to counting today as it happens.
-EXCLUDE_TODAY = True
+# Figures from this date onward are held out of the report until we decide to show
+# them. Nothing is lost - the calls are still collected, they are just not counted
+# here yet. Set to None to show everything up to and including today; set a date to
+# hold that day and everything after it.
+HOLD_FROM = "2026-12-07"
 
 # --- operating hours (mirrors build_report_api) - used for the ON-SHIFT drop rate ---
 def _dow(ds):  # Sun=0 .. Sat=6, matching the report
@@ -43,7 +44,7 @@ def snapshot():
 def main():
     snap, f = snapshot()
     data = snap["data"]   # [date, hour, minute, dir, sale, aband, hrdup]
-    cut = datetime.date.today().isoformat() if EXCLUDE_TODAY else None
+    cut = HOLD_FROM
     mon = collections.defaultdict(lambda: {"instructs":0, "inbound":0, "abandons":0, "inbound_shift":0})
     for r in data:
         ds = r[0]; hr = r[1]; m = ds[:7]
