@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T11:33:45Z",
+  "generated": "2026-12-08T11:48:58Z",
   "from": "2026-11-25",
   "to": "2026-12-08",
   "agentNames": [
@@ -631,8 +631,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-08": {
-        "in": 22,
-        "ans": 16,
+        "in": 23,
+        "ans": 17,
         "aband": 6
       },
       "2026-12-07": {
@@ -763,8 +763,8 @@
     "Accident Management": {
       "2026-12-08": {
         "UK-Accident-Management": {
-          "in": 8,
-          "ans": 8,
+          "in": 9,
+          "ans": 9,
           "aband": 0
         },
         "ResolveClaimsGroup": {
