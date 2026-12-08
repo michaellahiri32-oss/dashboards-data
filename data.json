@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-08T08:00:07+00:00",
+  "updated": "2026-12-08T08:30:04+00:00",
   "period": {
     "day": "2026-12-08",
     "month": "2026-12"
@@ -602,7 +602,7 @@
         },
         "2026-07": {
           "leads": 88,
-          "calls": 871,
+          "calls": 870,
           "wind": 0,
           "pi": 0,
           "weLeads": 26,
@@ -631,8 +631,8 @@
       "id": "michael-lahiri",
       "leadsToday": 0,
       "leadsMonth": 2,
-      "callsToday": 0,
-      "callsMonth": 165,
+      "callsToday": 1,
+      "callsMonth": 166,
       "windToday": 0,
       "windMonth": 0,
       "piToday": 0,
@@ -640,7 +640,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 2,
-          "calls": 165,
+          "calls": 166,
           "wind": 0,
           "pi": 0,
           "weLeads": 1,
@@ -700,6 +700,12 @@
         }
       },
       "byDay": {
+        "2026-12-08": {
+          "leads": 0,
+          "calls": 1,
+          "wind": 0,
+          "pi": 0
+        },
         "2026-12-07": {
           "leads": 1,
           "calls": 110,
