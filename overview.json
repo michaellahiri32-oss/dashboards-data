@@ -1,9 +1,9 @@
 {
   "day": "2026-12-08",
-  "calls": 1120,
+  "calls": 1154,
   "instructs": 18,
-  "dropped": 43,
-  "droppedPct": 3.85,
+  "dropped": 45,
+  "droppedPct": 3.91,
   "spend": 20744.69,
   "cpi": 1152.48,
   "history": {
@@ -208,12 +208,12 @@
       "droppedPct": 10.0
     },
     "2026-11-04": {
-      "calls": 262,
+      "calls": 263,
       "instructs": 17,
       "spend": 10118.29,
       "cpi": 595.19,
       "dropped": 12,
-      "droppedPct": 4.58
+      "droppedPct": 4.56
     },
     "2026-11-05": {
       "calls": 385,
@@ -312,12 +312,12 @@
       "droppedPct": 13.2
     },
     "2026-11-17": {
-      "calls": 671,
+      "calls": 672,
       "instructs": 23,
       "spend": 16042.25,
       "cpi": 697.49,
       "dropped": 67,
-      "droppedPct": 10.03
+      "droppedPct": 10.01
     },
     "2026-11-18": {
       "calls": 676,
@@ -464,12 +464,12 @@
       "droppedPct": 4.17
     },
     "2026-12-06": {
-      "calls": 247,
+      "calls": 246,
       "instructs": 7,
       "spend": 8900.08,
       "cpi": 1271.44,
       "dropped": 22,
-      "droppedPct": 8.91
+      "droppedPct": 8.94
     },
     "2026-12-07": {
       "calls": 1735,
@@ -480,12 +480,12 @@
       "droppedPct": 8.39
     },
     "2026-12-08": {
-      "calls": 1120,
+      "calls": 1154,
       "instructs": 18,
       "spend": 20744.69,
       "cpi": 1152.48,
-      "dropped": 43,
-      "droppedPct": 3.85
+      "dropped": 45,
+      "droppedPct": 3.91
     }
   },
   "hourly": {
@@ -508,7 +508,7 @@
         132,
         141,
         110,
-        1,
+        35,
         0,
         0,
         0,
@@ -608,7 +608,7 @@
         0,
         0,
         19,
-        60,
+        59,
         74,
         86,
         3,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-08T17:02:20+00:00",
-    "spend_asof": "2026-12-08T17:02:20+00:00",
+    "connex": "2026-12-08T17:17:30+00:00",
+    "spend_asof": "2026-12-08T17:17:30+00:00",
     "spend_updated": "2026-12-08T16:55:56Z",
     "spend_latest_day": "2026-12-08"
   },
-  "built": "2026-12-08T17:02:20+00:00"
+  "built": "2026-12-08T17:17:30+00:00"
 }
