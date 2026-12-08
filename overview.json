@@ -1,9 +1,9 @@
 {
   "day": "2026-12-08",
-  "calls": 3,
+  "calls": 5,
   "instructs": 0,
   "dropped": 0,
-  "droppedPct": null,
+  "droppedPct": 0.0,
   "spend": 0.0,
   "cpi": null,
   "history": {
@@ -32,12 +32,12 @@
       "droppedPct": 8.06
     },
     "2026-10-13": {
-      "calls": 286,
+      "calls": 287,
       "instructs": 20,
       "spend": 10305.0,
       "cpi": 515.25,
       "dropped": 11,
-      "droppedPct": 3.89
+      "droppedPct": 3.87
     },
     "2026-10-14": {
       "calls": 237,
@@ -152,12 +152,12 @@
       "droppedPct": 6.84
     },
     "2026-10-28": {
-      "calls": 274,
+      "calls": 275,
       "instructs": 15,
       "spend": 7057.57,
       "cpi": 470.5,
       "dropped": 9,
-      "droppedPct": 3.31
+      "droppedPct": 3.3
     },
     "2026-10-29": {
       "calls": 205,
@@ -456,12 +456,12 @@
       "droppedPct": null
     },
     "2026-12-05": {
-      "calls": 148,
+      "calls": 149,
       "instructs": 10,
       "spend": 5163.46,
       "cpi": 516.35,
       "dropped": 6,
-      "droppedPct": 4.17
+      "droppedPct": 4.14
     },
     "2026-12-06": {
       "calls": 246,
@@ -480,12 +480,12 @@
       "droppedPct": 8.39
     },
     "2026-12-08": {
-      "calls": 3,
+      "calls": 5,
       "instructs": 0,
       "spend": 0.0,
       "cpi": null,
       "dropped": 0,
-      "droppedPct": null
+      "droppedPct": 0.0
     }
   },
   "hourly": {
@@ -500,7 +500,7 @@
         0,
         2,
         1,
-        0,
+        2,
         0,
         0,
         0,
@@ -668,7 +668,7 @@
         0,
         0,
         0,
-        32,
+        33,
         47,
         36,
         29,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-08T08:32:18+00:00",
-    "spend_asof": "2026-12-08T08:32:18+00:00",
-    "spend_updated": "2026-12-08T08:29:41Z",
+    "connex": "2026-12-08T09:02:20+00:00",
+    "spend_asof": "2026-12-08T09:02:20+00:00",
+    "spend_updated": "2026-12-08T08:55:57Z",
     "spend_latest_day": "2026-12-07"
   },
-  "built": "2026-12-08T08:32:18+00:00"
+  "built": "2026-12-08T09:02:20+00:00"
 }
