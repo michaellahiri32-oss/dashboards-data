@@ -160,15 +160,28 @@ def make_headers(tok, cxm):
     return {"Authorization": "Bearer " + tok, "X-Authorization": xa,
             "Accept": "application/json", "X-Timezone": "Europe/London"}
 
+_AUTH = {}   # creds for mid-run token refresh; populated in main()
+def _reauth(H):
+    # token expired mid-run -> re-mint and update the shared headers dict in place
+    tok = get_token(_AUTH["E"], _AUTH["cid"], _AUTH["sec"])
+    H.update(make_headers(tok, _AUTH["cxm"]))
+    return H
+
 def api_get(E, H, path, params=None):
     url = E + path + ("?" + urllib.parse.urlencode(params) if params else "")
     last = None
+    reauths = 0
     for attempt in range(4):                       # retry transient Connex drops within the cycle
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=90) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            if 400 <= e.code < 500: raise          # client error will not fix on retry
+            if e.code == 401 and _AUTH and reauths < 2:
+                reauths += 1
+                try: _reauth(H)                    # refresh expired token, retry same call
+                except Exception as ex: last = ex
+                continue
+            if 400 <= e.code < 500: raise          # other client error will not fix on retry
             last = e
         except Exception as e:
             last = e                               # reset / timeout / DNS blip -> retry
@@ -714,6 +727,7 @@ def main():
         template = f.read()
 
     E = env("CXM_ENDPOINT").rstrip("/")
+    _AUTH.update(E=E, cid=env("CXM_CLIENT_ID"), sec=env("CXM_SECRET"), cxm=env("CXM_TOKEN"))
     H = make_headers(get_token(E, env("CXM_CLIENT_ID"), env("CXM_SECRET")), env("CXM_TOKEN"))
     outcomes = outcome_map(E, H)
     users = user_map(E, H)
