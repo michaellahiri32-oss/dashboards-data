@@ -1,19 +1,19 @@
 {
   "day": "2026-12-09",
-  "calls": 210,
-  "instructs": 6,
-  "dropped": 2,
-  "droppedPct": 0.97,
-  "spend": 3502.15,
-  "cpi": 583.69,
+  "calls": 328,
+  "instructs": 8,
+  "dropped": 7,
+  "droppedPct": 2.15,
+  "spend": 4964.01,
+  "cpi": 620.5,
   "history": {
     "2026-10-11": {
-      "calls": 109,
+      "calls": 108,
       "instructs": 12,
       "spend": 4878.03,
       "cpi": 406.5,
       "dropped": 30,
-      "droppedPct": 27.52
+      "droppedPct": 27.78
     },
     "2026-10-12": {
       "calls": 335,
@@ -200,12 +200,12 @@
       "droppedPct": 10.0
     },
     "2026-11-04": {
-      "calls": 263,
+      "calls": 262,
       "instructs": 17,
       "spend": 10118.29,
       "cpi": 595.19,
       "dropped": 12,
-      "droppedPct": 4.56
+      "droppedPct": 4.58
     },
     "2026-11-05": {
       "calls": 385,
@@ -240,12 +240,12 @@
       "droppedPct": 34.2
     },
     "2026-11-09": {
-      "calls": 497,
+      "calls": 496,
       "instructs": 20,
       "spend": 21584.0,
       "cpi": 1079.2,
       "dropped": 21,
-      "droppedPct": 4.24
+      "droppedPct": 4.25
     },
     "2026-11-10": {
       "calls": 235,
@@ -256,12 +256,12 @@
       "droppedPct": 4.8
     },
     "2026-11-11": {
-      "calls": 265,
+      "calls": 264,
       "instructs": 17,
       "spend": 8862.13,
       "cpi": 521.3,
       "dropped": 17,
-      "droppedPct": 6.42
+      "droppedPct": 6.44
     },
     "2026-11-12": {
       "calls": 215,
@@ -312,12 +312,12 @@
       "droppedPct": 10.03
     },
     "2026-11-18": {
-      "calls": 677,
+      "calls": 676,
       "instructs": 18,
       "spend": 12044.71,
       "cpi": 669.15,
       "dropped": 30,
-      "droppedPct": 4.43
+      "droppedPct": 4.44
     },
     "2026-11-19": {
       "calls": 1011,
@@ -336,12 +336,12 @@
       "droppedPct": 13.98
     },
     "2026-11-21": {
-      "calls": 192,
+      "calls": 191,
       "instructs": 9,
       "spend": 7378.9,
       "cpi": 819.88,
-      "dropped": 65,
-      "droppedPct": 34.76
+      "dropped": 64,
+      "droppedPct": 34.41
     },
     "2026-11-22": {
       "calls": 448,
@@ -400,12 +400,12 @@
       "droppedPct": 14.84
     },
     "2026-11-29": {
-      "calls": 479,
+      "calls": 478,
       "instructs": 13,
       "spend": 14404.31,
       "cpi": 1108.02,
       "dropped": 106,
-      "droppedPct": 22.32
+      "droppedPct": 22.36
     },
     "2026-11-30": {
       "calls": 1554,
@@ -432,7 +432,7 @@
       "droppedPct": 1.72
     },
     "2026-12-03": {
-      "calls": 649,
+      "calls": 650,
       "instructs": 30,
       "spend": 13077.83,
       "cpi": 435.93,
@@ -474,18 +474,18 @@
     "2026-12-08": {
       "calls": 1251,
       "instructs": 24,
-      "spend": 25185.95,
-      "cpi": 1049.41,
+      "spend": 25193.81,
+      "cpi": 1049.74,
       "dropped": 49,
       "droppedPct": 3.93
     },
     "2026-12-09": {
-      "calls": 210,
-      "instructs": 6,
-      "spend": 3502.15,
-      "cpi": 583.69,
-      "dropped": 2,
-      "droppedPct": 0.97
+      "calls": 328,
+      "instructs": 8,
+      "spend": 4964.01,
+      "cpi": 620.5,
+      "dropped": 7,
+      "droppedPct": 2.15
     }
   },
   "hourly": {
@@ -503,9 +503,9 @@
         55,
         65,
         51,
-        36,
-        0,
-        0,
+        58,
+        79,
+        17,
         0,
         0,
         0,
@@ -529,8 +529,8 @@
         2,
         2,
         0,
-        2,
-        0,
+        3,
+        1,
         0,
         0,
         0,
@@ -824,7 +824,7 @@
         0,
         1,
         3,
-        76,
+        77,
         90,
         73,
         78,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-09T12:36:20+00:00",
-    "spend_asof": "2026-12-09T12:36:20+00:00",
-    "spend_updated": "2026-12-09T12:29:41Z",
+    "connex": "2026-12-09T14:16:58+00:00",
+    "spend_asof": "2026-12-09T14:16:58+00:00",
+    "spend_updated": "2026-12-09T13:55:56Z",
     "spend_latest_day": "2026-12-09"
   },
-  "built": "2026-12-09T12:36:20+00:00"
+  "built": "2026-12-09T14:16:58+00:00"
 }
