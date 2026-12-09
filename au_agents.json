@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:03:11Z",
+  "generated": "2026-12-09T08:18:11Z",
   "from": "2026-11-26",
   "to": "2026-12-09",
   "agentNames": [
@@ -250,9 +250,9 @@
       "2026-12-09": {
         "logon": "10:54",
         "logonUk": "23:54",
-        "logoff": "18:08",
-        "logoffUk": "07:08",
-        "loggedMin": 433,
+        "logoff": "19:05",
+        "logoffUk": "08:05",
+        "loggedMin": 490,
         "breakMin": 109,
         "lunchMin": 0,
         "wrapMin": 5,
@@ -518,14 +518,14 @@
       "2026-12-09": {
         "logon": "12:28",
         "logonUk": "01:28",
-        "logoff": "17:34",
-        "logoffUk": "06:34",
-        "loggedMin": 306,
+        "logoff": "19:15",
+        "logoffUk": "08:15",
+        "loggedMin": 407,
         "breakMin": 0,
         "lunchMin": 0,
         "wrapMin": 1,
-        "talkMin": 11,
-        "calls": 5,
+        "talkMin": 16,
+        "calls": 8,
         "pauses": []
       },
       "2026-12-08": {
