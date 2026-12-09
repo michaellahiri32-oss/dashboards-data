@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-09T08:00:02+00:00",
+  "updated": "2026-12-09T08:40:04+00:00",
   "period": {
     "day": "2026-12-09",
     "month": "2026-12"
@@ -196,7 +196,7 @@
         },
         "2026-07": {
           "leads": 57,
-          "calls": 655,
+          "calls": 654,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -302,7 +302,7 @@
         },
         "2026-07": {
           "leads": 65,
-          "calls": 745,
+          "calls": 744,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
