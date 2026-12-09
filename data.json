@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-09T14:40:02+00:00",
+  "updated": "2026-12-09T14:50:02+00:00",
   "period": {
     "day": "2026-12-09",
     "month": "2026-12"
@@ -19,8 +19,8 @@
       "id": "peter-brunker",
       "leadsToday": 2,
       "leadsMonth": 42,
-      "callsToday": 77,
-      "callsMonth": 1048,
+      "callsToday": 79,
+      "callsMonth": 1050,
       "windToday": 0,
       "windMonth": 8,
       "piToday": 1,
@@ -28,7 +28,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 42,
-          "calls": 1048,
+          "calls": 1050,
           "wind": 8,
           "pi": 4,
           "weLeads": 8,
@@ -90,7 +90,7 @@
       "byDay": {
         "2026-12-09": {
           "leads": 2,
-          "calls": 77,
+          "calls": 79,
           "wind": 0,
           "pi": 1
         },
@@ -143,8 +143,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 3,
       "leadsMonth": 32,
-      "callsToday": 68,
-      "callsMonth": 1087,
+      "callsToday": 70,
+      "callsMonth": 1089,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -152,7 +152,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 32,
-          "calls": 1087,
+          "calls": 1089,
           "wind": 6,
           "pi": 0,
           "weLeads": 2,
@@ -202,7 +202,7 @@
         },
         "2026-07": {
           "leads": 61,
-          "calls": 678,
+          "calls": 679,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -214,7 +214,7 @@
       "byDay": {
         "2026-12-09": {
           "leads": 3,
-          "calls": 68,
+          "calls": 70,
           "wind": 0,
           "pi": 0
         },
@@ -261,8 +261,8 @@
       "id": "james-bridgwood",
       "leadsToday": 0,
       "leadsMonth": 31,
-      "callsToday": 60,
-      "callsMonth": 733,
+      "callsToday": 61,
+      "callsMonth": 734,
       "windToday": 0,
       "windMonth": 1,
       "piToday": 1,
@@ -270,7 +270,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 31,
-          "calls": 733,
+          "calls": 734,
           "wind": 1,
           "pi": 5,
           "weLeads": 0,
@@ -320,7 +320,7 @@
         },
         "2026-07": {
           "leads": 51,
-          "calls": 599,
+          "calls": 597,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -332,7 +332,7 @@
       "byDay": {
         "2026-12-09": {
           "leads": 0,
-          "calls": 60,
+          "calls": 61,
           "wind": 0,
           "pi": 1
         },
@@ -373,8 +373,8 @@
       "id": "daniel-gee",
       "leadsToday": 2,
       "leadsMonth": 29,
-      "callsToday": 57,
-      "callsMonth": 916,
+      "callsToday": 59,
+      "callsMonth": 918,
       "windToday": 0,
       "windMonth": 5,
       "piToday": 0,
@@ -382,7 +382,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 29,
-          "calls": 916,
+          "calls": 918,
           "wind": 5,
           "pi": 0,
           "weLeads": 2,
@@ -444,7 +444,7 @@
       "byDay": {
         "2026-12-09": {
           "leads": 2,
-          "calls": 57,
+          "calls": 59,
           "wind": 0,
           "pi": 0
         },
@@ -491,8 +491,8 @@
       "id": "gemma-stone",
       "leadsToday": 2,
       "leadsMonth": 28,
-      "callsToday": 67,
-      "callsMonth": 910,
+      "callsToday": 69,
+      "callsMonth": 912,
       "windToday": 0,
       "windMonth": 2,
       "piToday": 0,
@@ -500,7 +500,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 28,
-          "calls": 910,
+          "calls": 912,
           "wind": 2,
           "pi": 0,
           "weLeads": 0,
@@ -550,7 +550,7 @@
         },
         "2026-07": {
           "leads": 45,
-          "calls": 512,
+          "calls": 509,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -562,7 +562,7 @@
       "byDay": {
         "2026-12-09": {
           "leads": 2,
-          "calls": 67,
+          "calls": 69,
           "wind": 0,
           "pi": 0
         },
@@ -622,7 +622,7 @@
         },
         "2026-11": {
           "leads": 37,
-          "calls": 587,
+          "calls": 586,
           "wind": 0,
           "pi": 0,
           "weLeads": 33,
@@ -662,7 +662,7 @@
         },
         "2026-07": {
           "leads": 57,
-          "calls": 623,
+          "calls": 619,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
