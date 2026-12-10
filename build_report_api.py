@@ -108,7 +108,7 @@ SALE_EXCLUDE_NUMBERS  = {"447423588163", "447340003433", "447827418179", "447415
 SALE_EXCLUDE_DATED   = { "2026-12-01": {"447565082049"} }   # H&R sent in error on that date only; future days/occurrences count
 FORCE_HR              = {"447432154233"}
 DEDUP_EXEMPT          = {"447508635441"}
-AGENT_REASSIGN        = {"447727606730": "James Bridgwood", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
+AGENT_REASSIGN        = {"447462789168": "Gemma Stone", "447727606730": "James Bridgwood", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
 # EXCLUDE_CALLS is keyed by the raw AEST dialler timestamp in the CSV. The API
 # gives UTC, so those strings can't be matched here — re-key by interaction id if
 # needed (ask Claude to help find the 2 ids). Left empty so nothing is dropped wrongly.
