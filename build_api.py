@@ -43,7 +43,7 @@ SALE_EXCLUDE_NUMBERS  = {"447423588163", "447340003433", "447827418179", "447415
 SALE_EXCLUDE_DATED   = { "2026-12-01": {"447565082049"} }   # H&R sent in error on that date only; future days/occurrences count
 FORCE_HR              = {"447432154233"}
 DEDUP_EXEMPT          = {"447508635441"}
-AGENT_REASSIGN        = {"447727606730": "James Bridgwood", "447870407370": "Mel Abbott", "447793292655": "Daniel Gee", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
+AGENT_REASSIGN        = {"447462789168": "Gemma Stone", "447727606730": "James Bridgwood", "447870407370": "Mel Abbott", "447793292655": "Daniel Gee", "447758789895": "James Bridgwood", "447386335582": "Gemma Stone", "447518591855": "James Bridgwood", "447979060209": "James Bridgwood"}
 # manually-added H&R claims (mirror build_report_api.py MANUAL_CLAIMS): each injects one H&R lead credited to the named agent
 MANUAL_CLAIMS         = [
     {"date": "2026-10-31", "agent": "Mel Abbott"},   # +447391539070, logged as H&R
