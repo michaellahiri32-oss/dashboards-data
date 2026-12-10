@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T10:02:32Z",
+  "generated": "2026-12-10T10:06:32Z",
   "from": "2026-11-27",
   "to": "2026-12-10",
   "agentNames": [
@@ -618,8 +618,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-10": {
-        "in": 12,
-        "ans": 10,
+        "in": 11,
+        "ans": 9,
         "aband": 2
       },
       "2026-12-09": {
@@ -749,11 +749,6 @@
   "queues": {
     "Accident Management": {
       "2026-12-10": {
-        "UK-Accident-Management": {
-          "in": 4,
-          "ans": 4,
-          "aband": 0
-        },
         "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
           "in": 1,
           "ans": 1,
@@ -777,6 +772,11 @@
         "ResolveClaimsGroup": {
           "in": 1,
           "ans": 1,
+          "aband": 0
+        },
+        "UK-Accident-Management": {
+          "in": 3,
+          "ans": 3,
           "aband": 0
         }
       },
