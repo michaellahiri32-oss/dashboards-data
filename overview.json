@@ -1,9 +1,9 @@
 {
   "day": "2026-12-10",
-  "calls": 134,
+  "calls": 145,
   "instructs": 4,
   "dropped": 5,
-  "droppedPct": 3.85,
+  "droppedPct": 3.55,
   "spend": 2007.31,
   "cpi": 501.83,
   "history": {
@@ -96,12 +96,12 @@
       "droppedPct": 3.94
     },
     "2026-10-23": {
-      "calls": 127,
+      "calls": 126,
       "instructs": 6,
       "spend": 4255.18,
       "cpi": 709.2,
       "dropped": 5,
-      "droppedPct": 4.39
+      "droppedPct": 4.42
     },
     "2026-10-24": {
       "calls": 66,
@@ -304,12 +304,12 @@
       "droppedPct": 10.03
     },
     "2026-11-18": {
-      "calls": 676,
+      "calls": 677,
       "instructs": 18,
       "spend": 12044.71,
       "cpi": 669.15,
       "dropped": 30,
-      "droppedPct": 4.44
+      "droppedPct": 4.43
     },
     "2026-11-19": {
       "calls": 1011,
@@ -360,7 +360,7 @@
       "droppedPct": 2.99
     },
     "2026-11-25": {
-      "calls": 547,
+      "calls": 548,
       "instructs": 14,
       "spend": 9068.17,
       "cpi": 647.73,
@@ -456,15 +456,15 @@
       "droppedPct": 8.94
     },
     "2026-12-07": {
-      "calls": 1736,
+      "calls": 1735,
       "instructs": 47,
       "spend": 39647.35,
       "cpi": 843.56,
       "dropped": 145,
-      "droppedPct": 8.38
+      "droppedPct": 8.39
     },
     "2026-12-08": {
-      "calls": 1251,
+      "calls": 1252,
       "instructs": 24,
       "spend": 25193.81,
       "cpi": 1049.74,
@@ -480,12 +480,12 @@
       "droppedPct": 2.26
     },
     "2026-12-10": {
-      "calls": 134,
+      "calls": 145,
       "instructs": 4,
       "spend": 2007.31,
       "cpi": 501.83,
       "dropped": 5,
-      "droppedPct": 3.85
+      "droppedPct": 3.55
     }
   },
   "hourly": {
@@ -502,7 +502,7 @@
         3,
         57,
         65,
-        8,
+        19,
         0,
         0,
         0,
@@ -616,7 +616,7 @@
         132,
         141,
         110,
-        81,
+        82,
         49,
         1,
         0,
@@ -665,7 +665,7 @@
         204,
         227,
         202,
-        214,
+        213,
         195,
         158,
         158,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-10T11:11:24+00:00",
-    "spend_asof": "2026-12-10T11:11:24+00:00",
+    "connex": "2026-12-10T11:19:41+00:00",
+    "spend_asof": "2026-12-10T11:19:41+00:00",
     "spend_updated": "2026-12-10T10:55:58Z",
     "spend_latest_day": "2026-12-10"
   },
-  "built": "2026-12-10T11:11:24+00:00"
+  "built": "2026-12-10T11:19:41+00:00"
 }
