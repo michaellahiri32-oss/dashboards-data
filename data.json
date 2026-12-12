@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-12T15:20:02+00:00",
+  "updated": "2026-12-12T15:30:02+00:00",
   "period": {
     "day": "2026-12-12",
     "month": "2026-12"
@@ -153,8 +153,8 @@
     {
       "name": "Marlon Albohaithi",
       "id": "marlon-albohaithi",
-      "leadsToday": 0,
-      "leadsMonth": 36,
+      "leadsToday": 1,
+      "leadsMonth": 37,
       "callsToday": 3,
       "callsMonth": 1256,
       "windToday": 0,
@@ -163,11 +163,11 @@
       "piMonth": 0,
       "byMonth": {
         "2026-12": {
-          "leads": 36,
+          "leads": 37,
           "calls": 1256,
           "wind": 6,
           "pi": 0,
-          "weLeads": 2,
+          "weLeads": 3,
           "weCalls": 51,
           "weWind": 0,
           "wePi": 0
@@ -225,7 +225,7 @@
       },
       "byDay": {
         "2026-12-12": {
-          "leads": 0,
+          "leads": 1,
           "calls": 3,
           "wind": 0,
           "pi": 0
@@ -462,7 +462,7 @@
         },
         "2026-07": {
           "leads": 38,
-          "calls": 401,
+          "calls": 400,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -645,8 +645,8 @@
       "id": "mel-abbott",
       "leadsToday": 0,
       "leadsMonth": 4,
-      "callsToday": 2,
-      "callsMonth": 100,
+      "callsToday": 3,
+      "callsMonth": 101,
       "windToday": 0,
       "windMonth": 0,
       "piToday": 0,
@@ -654,11 +654,11 @@
       "byMonth": {
         "2026-12": {
           "leads": 4,
-          "calls": 100,
+          "calls": 101,
           "wind": 0,
           "pi": 0,
           "weLeads": 4,
-          "weCalls": 100,
+          "weCalls": 101,
           "weWind": 0,
           "wePi": 0
         },
@@ -704,7 +704,7 @@
         },
         "2026-07": {
           "leads": 50,
-          "calls": 504,
+          "calls": 503,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
@@ -716,7 +716,7 @@
       "byDay": {
         "2026-12-12": {
           "leads": 0,
-          "calls": 2,
+          "calls": 3,
           "wind": 0,
           "pi": 0
         },
