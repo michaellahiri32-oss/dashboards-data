@@ -4,7 +4,7 @@
   "instructs": 0,
   "dropped": 1,
   "droppedPct": 100.0,
-  "spend": 0.0,
+  "spend": 1.25,
   "cpi": null,
   "history": {
     "2026-10-15": {
@@ -482,7 +482,7 @@
     "2026-12-13": {
       "calls": 3,
       "instructs": 0,
-      "spend": 0.0,
+      "spend": 1.25,
       "cpi": null,
       "dropped": 1,
       "droppedPct": 100.0
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-13T16:47:12+00:00",
-    "spend_asof": "2026-12-13T16:47:12+00:00",
-    "spend_updated": "2026-12-13T16:29:41Z",
-    "spend_latest_day": "2026-12-12"
+    "connex": "2026-12-13T17:31:33+00:00",
+    "spend_asof": "2026-12-13T17:31:33+00:00",
+    "spend_updated": "2026-12-13T17:29:41Z",
+    "spend_latest_day": "2026-12-13"
   },
-  "built": "2026-12-13T16:47:12+00:00"
+  "built": "2026-12-13T17:31:33+00:00"
 }
