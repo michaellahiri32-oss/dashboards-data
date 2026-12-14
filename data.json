@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-14T12:20:02+00:00",
+  "updated": "2026-12-14T12:22:06+00:00",
   "period": {
     "day": "2026-12-14",
     "month": "2026-12"
@@ -210,11 +210,11 @@
         },
         "2026-08": {
           "leads": 76,
-          "calls": 780,
+          "calls": 779,
           "wind": 1,
           "pi": 0,
           "weLeads": 41,
-          "weCalls": 298,
+          "weCalls": 297,
           "weWind": 0,
           "wePi": 0
         },
@@ -551,8 +551,8 @@
       "id": "gemma-stone",
       "leadsToday": 0,
       "leadsMonth": 33,
-      "callsToday": 30,
-      "callsMonth": 1062,
+      "callsToday": 31,
+      "callsMonth": 1063,
       "windToday": 0,
       "windMonth": 2,
       "piToday": 0,
@@ -560,7 +560,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 33,
-          "calls": 1062,
+          "calls": 1063,
           "wind": 2,
           "pi": 0,
           "weLeads": 0,
@@ -622,7 +622,7 @@
       "byDay": {
         "2026-12-14": {
           "leads": 0,
-          "calls": 30,
+          "calls": 31,
           "wind": 0,
           "pi": 0
         },
