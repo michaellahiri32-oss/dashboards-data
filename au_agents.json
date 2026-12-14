@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T11:34:15Z",
+  "generated": "2026-12-14T11:43:35Z",
   "from": "2026-12-01",
   "to": "2026-12-14",
   "agentNames": [
@@ -606,8 +606,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-14": {
-        "in": 23,
-        "ans": 11,
+        "in": 24,
+        "ans": 12,
         "aband": 12
       },
       "2026-12-13": {
@@ -738,8 +738,8 @@
     "Accident Management": {
       "2026-12-14": {
         "UK-Accident-Management": {
-          "in": 1,
-          "ans": 1,
+          "in": 2,
+          "ans": 2,
           "aband": 0
         },
         "Keep-Driving-INB": {
