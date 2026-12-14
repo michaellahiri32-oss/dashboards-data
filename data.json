@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-14T17:32:09+00:00",
+  "updated": "2026-12-14T17:41:57+00:00",
   "period": {
     "day": "2026-12-14",
     "month": "2026-12"
@@ -20,7 +20,7 @@
       "leadsToday": 1,
       "leadsMonth": 55,
       "callsToday": 86,
-      "callsMonth": 1297,
+      "callsMonth": 1298,
       "windToday": 0,
       "windMonth": 8,
       "piToday": 0,
@@ -28,11 +28,11 @@
       "byMonth": {
         "2026-12": {
           "leads": 55,
-          "calls": 1297,
+          "calls": 1298,
           "wind": 8,
           "pi": 4,
           "weLeads": 11,
-          "weCalls": 124,
+          "weCalls": 125,
           "weWind": 0,
           "wePi": 0
         },
@@ -132,7 +132,7 @@
         },
         "2026-12-05": {
           "leads": 4,
-          "calls": 47,
+          "calls": 48,
           "wind": 0,
           "pi": 0
         },
@@ -297,8 +297,8 @@
       "id": "james-bridgwood",
       "leadsToday": 3,
       "leadsMonth": 37,
-      "callsToday": 63,
-      "callsMonth": 913,
+      "callsToday": 64,
+      "callsMonth": 914,
       "windToday": 0,
       "windMonth": 3,
       "piToday": 0,
@@ -306,7 +306,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 37,
-          "calls": 913,
+          "calls": 914,
           "wind": 3,
           "pi": 5,
           "weLeads": 0,
@@ -356,7 +356,7 @@
         },
         "2026-07": {
           "leads": 41,
-          "calls": 461,
+          "calls": 460,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -368,7 +368,7 @@
       "byDay": {
         "2026-12-14": {
           "leads": 3,
-          "calls": 63,
+          "calls": 64,
           "wind": 0,
           "pi": 0
         },
