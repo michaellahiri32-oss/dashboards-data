@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-15T15:41:59+00:00",
+  "updated": "2026-12-15T15:51:59+00:00",
   "period": {
     "day": "2026-12-15",
     "month": "2026-12"
@@ -167,8 +167,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 1,
       "leadsMonth": 42,
-      "callsToday": 51,
-      "callsMonth": 1407,
+      "callsToday": 52,
+      "callsMonth": 1408,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 2,
@@ -176,7 +176,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 42,
-          "calls": 1407,
+          "calls": 1408,
           "wind": 6,
           "pi": 2,
           "weLeads": 4,
@@ -238,7 +238,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 1,
-          "calls": 51,
+          "calls": 52,
           "wind": 0,
           "pi": 2
         },
@@ -338,7 +338,7 @@
         },
         "2026-10": {
           "leads": 68,
-          "calls": 921,
+          "calls": 922,
           "wind": 3,
           "pi": 2,
           "weLeads": 8,
@@ -445,8 +445,8 @@
       "id": "james-bridgwood",
       "leadsToday": 1,
       "leadsMonth": 38,
-      "callsToday": 46,
-      "callsMonth": 968,
+      "callsToday": 48,
+      "callsMonth": 971,
       "windToday": 0,
       "windMonth": 3,
       "piToday": 0,
@@ -454,7 +454,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 38,
-          "calls": 968,
+          "calls": 971,
           "wind": 3,
           "pi": 5,
           "weLeads": 0,
@@ -464,7 +464,7 @@
         },
         "2026-11": {
           "leads": 105,
-          "calls": 2195,
+          "calls": 2196,
           "wind": 4,
           "pi": 4,
           "weLeads": 27,
@@ -516,7 +516,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 1,
-          "calls": 46,
+          "calls": 48,
           "wind": 0,
           "pi": 0
         },
@@ -546,7 +546,7 @@
         },
         "2026-12-07": {
           "leads": 7,
-          "calls": 197,
+          "calls": 198,
           "wind": 1,
           "pi": 1
         },
