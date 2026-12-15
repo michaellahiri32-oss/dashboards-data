@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-15T15:02:10+00:00",
+  "updated": "2026-12-15T15:11:59+00:00",
   "period": {
     "day": "2026-12-15",
     "month": "2026-12"
@@ -19,8 +19,8 @@
       "id": "peter-brunker",
       "leadsToday": 2,
       "leadsMonth": 58,
-      "callsToday": 38,
-      "callsMonth": 1340,
+      "callsToday": 39,
+      "callsMonth": 1341,
       "windToday": 2,
       "windMonth": 10,
       "piToday": 0,
@@ -28,7 +28,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 58,
-          "calls": 1340,
+          "calls": 1341,
           "wind": 10,
           "pi": 4,
           "weLeads": 11,
@@ -78,7 +78,7 @@
         },
         "2026-07": {
           "leads": 39,
-          "calls": 401,
+          "calls": 400,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -90,7 +90,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 2,
-          "calls": 38,
+          "calls": 39,
           "wind": 2,
           "pi": 0
         },
@@ -167,8 +167,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 1,
       "leadsMonth": 42,
-      "callsToday": 48,
-      "callsMonth": 1404,
+      "callsToday": 49,
+      "callsMonth": 1405,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -176,7 +176,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 42,
-          "calls": 1404,
+          "calls": 1405,
           "wind": 6,
           "pi": 0,
           "weLeads": 4,
@@ -226,7 +226,7 @@
         },
         "2026-07": {
           "leads": 47,
-          "calls": 448,
+          "calls": 447,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -238,7 +238,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 1,
-          "calls": 48,
+          "calls": 49,
           "wind": 0,
           "pi": 0
         },
@@ -309,8 +309,8 @@
       "id": "daniel-gee",
       "leadsToday": 2,
       "leadsMonth": 38,
-      "callsToday": 39,
-      "callsMonth": 1154,
+      "callsToday": 41,
+      "callsMonth": 1156,
       "windToday": 0,
       "windMonth": 5,
       "piToday": 0,
@@ -318,7 +318,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 38,
-          "calls": 1154,
+          "calls": 1156,
           "wind": 5,
           "pi": 1,
           "weLeads": 2,
@@ -380,7 +380,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 2,
-          "calls": 39,
+          "calls": 41,
           "wind": 0,
           "pi": 0
         },
@@ -445,8 +445,8 @@
       "id": "james-bridgwood",
       "leadsToday": 1,
       "leadsMonth": 38,
-      "callsToday": 43,
-      "callsMonth": 965,
+      "callsToday": 44,
+      "callsMonth": 966,
       "windToday": 0,
       "windMonth": 3,
       "piToday": 0,
@@ -454,7 +454,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 38,
-          "calls": 965,
+          "calls": 966,
           "wind": 3,
           "pi": 5,
           "weLeads": 0,
@@ -516,7 +516,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 1,
-          "calls": 43,
+          "calls": 44,
           "wind": 0,
           "pi": 0
         },
