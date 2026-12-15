@@ -18,7 +18,7 @@ MANUAL_SPEND = {"2026-06": 78172, "2026-07": 247597, "2026-08": 230840}
 # them. Nothing is lost - the calls are still collected, they are just not counted
 # here yet. Set to None to show everything up to and including today; set a date to
 # hold that day and everything after it.
-HOLD_FROM = "2026-12-07"
+HOLD_FROM = None
 
 # --- operating hours (mirrors build_report_api) - used for the ON-SHIFT drop rate ---
 def _dow(ds):  # Sun=0 .. Sat=6, matching the report
