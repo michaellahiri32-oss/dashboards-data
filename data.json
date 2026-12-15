@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-15T14:42:01+00:00",
+  "updated": "2026-12-15T14:51:59+00:00",
   "period": {
     "day": "2026-12-15",
     "month": "2026-12"
@@ -167,8 +167,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 1,
       "leadsMonth": 42,
-      "callsToday": 46,
-      "callsMonth": 1402,
+      "callsToday": 47,
+      "callsMonth": 1403,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -176,7 +176,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 42,
-          "calls": 1402,
+          "calls": 1403,
           "wind": 6,
           "pi": 0,
           "weLeads": 4,
@@ -238,7 +238,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 1,
-          "calls": 46,
+          "calls": 47,
           "wind": 0,
           "pi": 0
         },
@@ -575,8 +575,8 @@
       "id": "gemma-stone",
       "leadsToday": 2,
       "leadsMonth": 36,
-      "callsToday": 38,
-      "callsMonth": 1151,
+      "callsToday": 39,
+      "callsMonth": 1152,
       "windToday": 0,
       "windMonth": 2,
       "piToday": 0,
@@ -584,7 +584,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 36,
-          "calls": 1151,
+          "calls": 1152,
           "wind": 2,
           "pi": 0,
           "weLeads": 0,
@@ -646,7 +646,7 @@
       "byDay": {
         "2026-12-15": {
           "leads": 2,
-          "calls": 38,
+          "calls": 39,
           "wind": 0,
           "pi": 0
         },
