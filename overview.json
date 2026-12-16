@@ -1,9 +1,9 @@
 {
   "day": "2026-12-16",
-  "calls": 240,
+  "calls": 248,
   "instructs": 6,
   "dropped": 3,
-  "droppedPct": 1.27,
+  "droppedPct": 1.22,
   "spend": 3491.65,
   "cpi": 581.94,
   "history": {
@@ -32,12 +32,12 @@
       "droppedPct": 6.76
     },
     "2026-10-21": {
-      "calls": 202,
+      "calls": 203,
       "instructs": 5,
       "spend": 5935.5,
       "cpi": 1187.1,
       "dropped": 8,
-      "droppedPct": 3.98
+      "droppedPct": 3.96
     },
     "2026-10-22": {
       "calls": 127,
@@ -184,12 +184,12 @@
       "droppedPct": 34.2
     },
     "2026-11-09": {
-      "calls": 497,
+      "calls": 496,
       "instructs": 20,
       "spend": 21584.0,
       "cpi": 1079.2,
       "dropped": 21,
-      "droppedPct": 4.24
+      "droppedPct": 4.25
     },
     "2026-11-10": {
       "calls": 235,
@@ -408,12 +408,12 @@
       "droppedPct": 8.94
     },
     "2026-12-07": {
-      "calls": 1736,
+      "calls": 1735,
       "instructs": 47,
       "spend": 39653.67,
       "cpi": 843.7,
       "dropped": 145,
-      "droppedPct": 8.38
+      "droppedPct": 8.39
     },
     "2026-12-08": {
       "calls": 1251,
@@ -480,12 +480,12 @@
       "droppedPct": 0.94
     },
     "2026-12-16": {
-      "calls": 240,
+      "calls": 248,
       "instructs": 6,
       "spend": 3491.65,
       "cpi": 581.94,
       "dropped": 3,
-      "droppedPct": 1.27
+      "droppedPct": 1.22
     }
   },
   "hourly": {
@@ -506,7 +506,7 @@
         52,
         33,
         35,
-        1,
+        9,
         0,
         0,
         0,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-16T15:01:33+00:00",
-    "spend_asof": "2026-12-16T15:01:33+00:00",
+    "connex": "2026-12-16T15:12:02+00:00",
+    "spend_asof": "2026-12-16T15:12:02+00:00",
     "spend_updated": "2026-12-16T14:55:56Z",
     "spend_latest_day": "2026-12-16"
   },
-  "built": "2026-12-16T15:01:33+00:00"
+  "built": "2026-12-16T15:12:02+00:00"
 }
