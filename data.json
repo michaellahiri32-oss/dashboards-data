@@ -1,8 +1,8 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-15T20:52:03+00:00",
+  "updated": "2026-12-16T08:02:05+00:00",
   "period": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "month": "2026-12"
   },
   "months": [
@@ -17,11 +17,11 @@
     {
       "name": "Peter Brunker",
       "id": "peter-brunker",
-      "leadsToday": 2,
+      "leadsToday": 0,
       "leadsMonth": 58,
-      "callsToday": 55,
+      "callsToday": 0,
       "callsMonth": 1357,
-      "windToday": 2,
+      "windToday": 0,
       "windMonth": 10,
       "piToday": 0,
       "piMonth": 4,
@@ -165,13 +165,13 @@
     {
       "name": "Marlon Albohaithi",
       "id": "marlon-albohaithi",
-      "leadsToday": 4,
+      "leadsToday": 0,
       "leadsMonth": 45,
-      "callsToday": 68,
+      "callsToday": 0,
       "callsMonth": 1424,
       "windToday": 0,
       "windMonth": 6,
-      "piToday": 2,
+      "piToday": 0,
       "piMonth": 2,
       "byMonth": {
         "2026-12": {
@@ -307,9 +307,9 @@
     {
       "name": "James Bridgwood",
       "id": "james-bridgwood",
-      "leadsToday": 2,
+      "leadsToday": 0,
       "leadsMonth": 39,
-      "callsToday": 66,
+      "callsToday": 0,
       "callsMonth": 988,
       "windToday": 0,
       "windMonth": 3,
@@ -437,9 +437,9 @@
     {
       "name": "Daniel Gee",
       "id": "daniel-gee",
-      "leadsToday": 2,
+      "leadsToday": 0,
       "leadsMonth": 38,
-      "callsToday": 64,
+      "callsToday": 0,
       "callsMonth": 1179,
       "windToday": 0,
       "windMonth": 5,
@@ -573,9 +573,9 @@
     {
       "name": "Gemma Stone",
       "id": "gemma-stone",
-      "leadsToday": 3,
+      "leadsToday": 0,
       "leadsMonth": 37,
-      "callsToday": 59,
+      "callsToday": 0,
       "callsMonth": 1172,
       "windToday": 0,
       "windMonth": 2,
