@@ -1,9 +1,9 @@
 {
   "day": "2026-12-16",
-  "calls": 319,
+  "calls": 327,
   "instructs": 7,
-  "dropped": 5,
-  "droppedPct": 1.58,
+  "dropped": 6,
+  "droppedPct": 1.85,
   "spend": 4901.89,
   "cpi": 700.27,
   "history": {
@@ -360,7 +360,7 @@
       "droppedPct": 22.3
     },
     "2026-12-01": {
-      "calls": 826,
+      "calls": 825,
       "instructs": 24,
       "spend": 13031.34,
       "cpi": 542.97,
@@ -408,12 +408,12 @@
       "droppedPct": 8.94
     },
     "2026-12-07": {
-      "calls": 1736,
+      "calls": 1735,
       "instructs": 47,
       "spend": 39653.67,
       "cpi": 843.7,
       "dropped": 145,
-      "droppedPct": 8.38
+      "droppedPct": 8.39
     },
     "2026-12-08": {
       "calls": 1251,
@@ -424,12 +424,12 @@
       "droppedPct": 3.93
     },
     "2026-12-09": {
-      "calls": 581,
+      "calls": 582,
       "instructs": 16,
       "spend": 11197.48,
       "cpi": 699.84,
       "dropped": 13,
-      "droppedPct": 2.26
+      "droppedPct": 2.25
     },
     "2026-12-10": {
       "calls": 500,
@@ -480,12 +480,12 @@
       "droppedPct": 0.94
     },
     "2026-12-16": {
-      "calls": 319,
+      "calls": 327,
       "instructs": 7,
       "spend": 4901.89,
       "cpi": 700.27,
-      "dropped": 5,
-      "droppedPct": 1.58
+      "dropped": 6,
+      "droppedPct": 1.85
     }
   },
   "hourly": {
@@ -505,9 +505,9 @@
         37,
         52,
         33,
-        35,
+        36,
         40,
-        40,
+        47,
         0,
         0,
         0,
@@ -887,7 +887,7 @@
         73,
         66,
         40,
-        29,
+        30,
         1,
         0,
         1,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-16T16:41:39+00:00",
-    "spend_asof": "2026-12-16T16:41:39+00:00",
+    "connex": "2026-12-16T16:51:29+00:00",
+    "spend_asof": "2026-12-16T16:51:29+00:00",
     "spend_updated": "2026-12-16T16:29:40Z",
     "spend_latest_day": "2026-12-16"
   },
-  "built": "2026-12-16T16:41:39+00:00"
+  "built": "2026-12-16T16:51:29+00:00"
 }
