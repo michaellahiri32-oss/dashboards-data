@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-17T11:42:12+00:00",
+  "updated": "2026-12-17T11:52:18+00:00",
   "period": {
     "day": "2026-12-17",
     "month": "2026-12"
@@ -19,8 +19,8 @@
       "id": "peter-brunker",
       "leadsToday": 1,
       "leadsMonth": 62,
-      "callsToday": 32,
-      "callsMonth": 1477,
+      "callsToday": 36,
+      "callsMonth": 1481,
       "windToday": 0,
       "windMonth": 10,
       "piToday": 0,
@@ -28,7 +28,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 62,
-          "calls": 1477,
+          "calls": 1481,
           "wind": 10,
           "pi": 5,
           "weLeads": 11,
@@ -90,7 +90,7 @@
       "byDay": {
         "2026-12-17": {
           "leads": 1,
-          "calls": 32,
+          "calls": 36,
           "wind": 0,
           "pi": 0
         },
@@ -179,8 +179,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 0,
       "leadsMonth": 48,
-      "callsToday": 30,
-      "callsMonth": 1534,
+      "callsToday": 34,
+      "callsMonth": 1538,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -188,7 +188,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 48,
-          "calls": 1534,
+          "calls": 1538,
           "wind": 6,
           "pi": 2,
           "weLeads": 4,
@@ -237,8 +237,8 @@
           "wePi": 0
         },
         "2026-07": {
-          "leads": 37,
-          "calls": 366,
+          "leads": 36,
+          "calls": 363,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -250,7 +250,7 @@
       "byDay": {
         "2026-12-17": {
           "leads": 0,
-          "calls": 30,
+          "calls": 34,
           "wind": 0,
           "pi": 0
         },
@@ -333,8 +333,8 @@
       "id": "daniel-gee",
       "leadsToday": 1,
       "leadsMonth": 43,
-      "callsToday": 18,
-      "callsMonth": 1270,
+      "callsToday": 23,
+      "callsMonth": 1275,
       "windToday": 0,
       "windMonth": 5,
       "piToday": 0,
@@ -342,7 +342,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 43,
-          "calls": 1270,
+          "calls": 1275,
           "wind": 5,
           "pi": 1,
           "weLeads": 2,
@@ -404,7 +404,7 @@
       "byDay": {
         "2026-12-17": {
           "leads": 1,
-          "calls": 18,
+          "calls": 23,
           "wind": 0,
           "pi": 0
         },
@@ -482,7 +482,7 @@
       "leadsToday": 0,
       "leadsMonth": 41,
       "callsToday": 27,
-      "callsMonth": 1083,
+      "callsMonth": 1082,
       "windToday": 0,
       "windMonth": 4,
       "piToday": 0,
@@ -490,7 +490,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 41,
-          "calls": 1083,
+          "calls": 1082,
           "wind": 4,
           "pi": 5,
           "weLeads": 0,
@@ -594,7 +594,7 @@
         },
         "2026-12-07": {
           "leads": 7,
-          "calls": 198,
+          "calls": 197,
           "wind": 1,
           "pi": 1
         },
@@ -621,8 +621,8 @@
     {
       "name": "Gemma Stone",
       "id": "gemma-stone",
-      "leadsToday": 0,
-      "leadsMonth": 38,
+      "leadsToday": 1,
+      "leadsMonth": 39,
       "callsToday": 26,
       "callsMonth": 1276,
       "windToday": 0,
@@ -631,7 +631,7 @@
       "piMonth": 0,
       "byMonth": {
         "2026-12": {
-          "leads": 38,
+          "leads": 39,
           "calls": 1276,
           "wind": 2,
           "pi": 0,
@@ -682,7 +682,7 @@
         },
         "2026-07": {
           "leads": 26,
-          "calls": 273,
+          "calls": 269,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -693,7 +693,7 @@
       },
       "byDay": {
         "2026-12-17": {
-          "leads": 0,
+          "leads": 1,
           "calls": 26,
           "wind": 0,
           "pi": 0
@@ -823,8 +823,8 @@
           "wePi": 0
         },
         "2026-07": {
-          "leads": 44,
-          "calls": 365,
+          "leads": 43,
+          "calls": 362,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
