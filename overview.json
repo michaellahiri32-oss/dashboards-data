@@ -1,9 +1,9 @@
 {
   "day": "2026-12-17",
-  "calls": 164,
+  "calls": 169,
   "instructs": 3,
   "dropped": 1,
-  "droppedPct": 0.62,
+  "droppedPct": 0.6,
   "spend": 3088.56,
   "cpi": 1029.52,
   "history": {
@@ -248,20 +248,20 @@
       "droppedPct": 10.03
     },
     "2026-11-18": {
-      "calls": 676,
+      "calls": 677,
       "instructs": 18,
       "spend": 12044.71,
       "cpi": 669.15,
       "dropped": 30,
-      "droppedPct": 4.44
+      "droppedPct": 4.43
     },
     "2026-11-19": {
-      "calls": 1011,
+      "calls": 1012,
       "instructs": 25,
       "spend": 18524.86,
       "cpi": 740.99,
       "dropped": 58,
-      "droppedPct": 5.75
+      "droppedPct": 5.74
     },
     "2026-11-20": {
       "calls": 361,
@@ -312,7 +312,7 @@
       "droppedPct": 1.47
     },
     "2026-11-26": {
-      "calls": 396,
+      "calls": 397,
       "instructs": 14,
       "spend": 6970.61,
       "cpi": 497.9,
@@ -464,7 +464,7 @@
       "droppedPct": 2.23
     },
     "2026-12-15": {
-      "calls": 320,
+      "calls": 321,
       "instructs": 13,
       "spend": 7163.22,
       "cpi": 551.02,
@@ -480,12 +480,12 @@
       "droppedPct": 2.51
     },
     "2026-12-17": {
-      "calls": 164,
+      "calls": 169,
       "instructs": 3,
       "spend": 3088.56,
       "cpi": 1029.52,
       "dropped": 1,
-      "droppedPct": 0.62
+      "droppedPct": 0.6
     }
   },
   "hourly": {
@@ -503,7 +503,7 @@
         44,
         41,
         74,
-        3,
+        8,
         0,
         0,
         0,
@@ -609,7 +609,7 @@
         0,
         0,
         33,
-        32,
+        33,
         44,
         43,
         32,
@@ -923,10 +923,10 @@
     }
   },
   "updated": {
-    "connex": "2026-12-17T12:01:42+00:00",
-    "spend_asof": "2026-12-17T12:01:42+00:00",
+    "connex": "2026-12-17T12:05:57+00:00",
+    "spend_asof": "2026-12-17T12:05:57+00:00",
     "spend_updated": "2026-12-17T11:55:57Z",
     "spend_latest_day": "2026-12-17"
   },
-  "built": "2026-12-17T12:01:42+00:00"
+  "built": "2026-12-17T12:05:57+00:00"
 }
