@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-18T11:52:06+00:00",
+  "updated": "2026-12-18T12:02:14+00:00",
   "period": {
     "day": "2026-12-18",
     "month": "2026-12"
@@ -765,8 +765,8 @@
       "id": "mel-abbott",
       "leadsToday": 0,
       "leadsMonth": 6,
-      "callsToday": 1,
-      "callsMonth": 119,
+      "callsToday": 2,
+      "callsMonth": 120,
       "windToday": 0,
       "windMonth": 0,
       "piToday": 0,
@@ -774,7 +774,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 6,
-          "calls": 119,
+          "calls": 120,
           "wind": 0,
           "pi": 0,
           "weLeads": 6,
@@ -836,7 +836,7 @@
       "byDay": {
         "2026-12-18": {
           "leads": 0,
-          "calls": 1,
+          "calls": 2,
           "wind": 0,
           "pi": 0
         },
