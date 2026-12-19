@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T18:48:20Z",
+  "generated": "2026-12-19T18:51:59Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-19"
@@ -416,8 +416,8 @@
       "m": "2026-12",
       "label": "Dec 26",
       "instructs": 256,
-      "inbound": 8567,
-      "inbound_shift": 8661,
+      "inbound": 8569,
+      "inbound_shift": 8663,
       "abandons": 347,
       "spend": 189482.43,
       "weeks": [
@@ -449,8 +449,8 @@
           "start": "2026-12-14",
           "end": "2026-12-19",
           "instructs": 57,
-          "inbound": 1965,
-          "inbound_shift": 1989,
+          "inbound": 1967,
+          "inbound_shift": 1991,
           "abandons": 42,
           "spend": 47024.09
         }
