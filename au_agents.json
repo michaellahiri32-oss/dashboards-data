@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T21:03:50Z",
-  "from": "2026-12-05",
-  "to": "2026-12-18",
+  "generated": "2026-12-19T08:03:37Z",
+  "from": "2026-12-06",
+  "to": "2026-12-19",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -1042,11 +1042,6 @@
         "in": 5,
         "ans": 1,
         "aband": 4
-      },
-      "2026-12-05": {
-        "in": 4,
-        "ans": 0,
-        "aband": 4
       }
     },
     "Alex Harrison": {
@@ -1099,11 +1094,6 @@
         "in": 7,
         "ans": 7,
         "aband": 0
-      },
-      "2026-12-05": {
-        "in": 1,
-        "ans": 0,
-        "aband": 1
       }
     }
   },
@@ -1419,23 +1409,6 @@
           "ans": 0,
           "aband": 3
         }
-      },
-      "2026-12-05": {
-        "ResolveClaimsGroup": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
-        },
-        "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
-          "in": 2,
-          "ans": 0,
-          "aband": 2
-        },
-        "Keep-Driving-INB": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
-        }
       }
     },
     "Alex Harrison": {
@@ -1682,13 +1655,6 @@
           "in": 1,
           "ans": 1,
           "aband": 0
-        }
-      },
-      "2026-12-05": {
-        "Resolve-Law-Physio": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
         }
       }
     }
