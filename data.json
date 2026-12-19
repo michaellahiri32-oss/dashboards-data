@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-19T16:42:08+00:00",
+  "updated": "2026-12-19T16:51:57+00:00",
   "period": {
     "day": "2026-12-19",
     "month": "2026-12"
@@ -38,7 +38,7 @@
         },
         "2026-11": {
           "leads": 107,
-          "calls": 2126,
+          "calls": 2125,
           "wind": 21,
           "pi": 6,
           "weLeads": 5,
@@ -398,7 +398,7 @@
         },
         "2026-07": {
           "leads": 32,
-          "calls": 234,
+          "calls": 233,
           "wind": 0,
           "pi": 0,
           "weLeads": 6,
@@ -546,7 +546,7 @@
         },
         "2026-07": {
           "leads": 28,
-          "calls": 304,
+          "calls": 302,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -688,7 +688,7 @@
         },
         "2026-07": {
           "leads": 20,
-          "calls": 203,
+          "calls": 202,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -769,8 +769,8 @@
     {
       "name": "Mel Abbott",
       "id": "mel-abbott",
-      "leadsToday": 2,
-      "leadsMonth": 8,
+      "leadsToday": 3,
+      "leadsMonth": 9,
       "callsToday": 22,
       "callsMonth": 143,
       "windToday": 0,
@@ -779,11 +779,11 @@
       "piMonth": 0,
       "byMonth": {
         "2026-12": {
-          "leads": 8,
+          "leads": 9,
           "calls": 143,
           "wind": 0,
           "pi": 0,
-          "weLeads": 8,
+          "weLeads": 9,
           "weCalls": 140,
           "weWind": 0,
           "wePi": 0
@@ -830,7 +830,7 @@
         },
         "2026-07": {
           "leads": 38,
-          "calls": 292,
+          "calls": 291,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
@@ -841,7 +841,7 @@
       },
       "byDay": {
         "2026-12-19": {
-          "leads": 2,
+          "leads": 3,
           "calls": 22,
           "wind": 0,
           "pi": 0
