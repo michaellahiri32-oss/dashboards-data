@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-19T15:21:59+00:00",
+  "updated": "2026-12-19T15:32:16+00:00",
   "period": {
     "day": "2026-12-19",
     "month": "2026-12"
@@ -38,7 +38,7 @@
         },
         "2026-11": {
           "leads": 107,
-          "calls": 2125,
+          "calls": 2126,
           "wind": 21,
           "pi": 6,
           "weLeads": 5,
@@ -48,7 +48,7 @@
         },
         "2026-10": {
           "leads": 61,
-          "calls": 894,
+          "calls": 893,
           "wind": 3,
           "pi": 1,
           "weLeads": 1,
@@ -77,8 +77,8 @@
           "wePi": 0
         },
         "2026-07": {
-          "leads": 28,
-          "calls": 231,
+          "leads": 27,
+          "calls": 230,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -238,7 +238,7 @@
         },
         "2026-07": {
           "leads": 28,
-          "calls": 265,
+          "calls": 263,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -392,7 +392,7 @@
         },
         "2026-07": {
           "leads": 32,
-          "calls": 248,
+          "calls": 246,
           "wind": 0,
           "pi": 0,
           "weLeads": 6,
@@ -682,7 +682,7 @@
         },
         "2026-07": {
           "leads": 21,
-          "calls": 214,
+          "calls": 211,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -824,7 +824,7 @@
         },
         "2026-07": {
           "leads": 38,
-          "calls": 307,
+          "calls": 304,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
@@ -871,8 +871,8 @@
       "id": "michael-lahiri",
       "leadsToday": 0,
       "leadsMonth": 2,
-      "callsToday": 9,
-      "callsMonth": 198,
+      "callsToday": 13,
+      "callsMonth": 202,
       "windToday": 0,
       "windMonth": 0,
       "piToday": 0,
@@ -880,17 +880,17 @@
       "byMonth": {
         "2026-12": {
           "leads": 2,
-          "calls": 198,
+          "calls": 202,
           "wind": 0,
           "pi": 0,
           "weLeads": 1,
-          "weCalls": 61,
+          "weCalls": 65,
           "weWind": 0,
           "wePi": 0
         },
         "2026-11": {
           "leads": 15,
-          "calls": 444,
+          "calls": 445,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -942,7 +942,7 @@
       "byDay": {
         "2026-12-19": {
           "leads": 0,
-          "calls": 9,
+          "calls": 13,
           "wind": 0,
           "pi": 0
         },
