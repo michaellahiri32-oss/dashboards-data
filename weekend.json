@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:48:31Z",
+  "generated": "2026-12-19T17:51:57Z",
   "from": "2026-09-01",
   "rows": [
     {
@@ -123,9 +123,9 @@
       "date": "2026-10-04",
       "dow": "Sun",
       "spend": null,
-      "calls": 47,
+      "calls": 48,
       "instructs": 10,
-      "conv": 21.3,
+      "conv": 20.8,
       "cpi": null,
       "offered": 44,
       "drops": 11,
@@ -396,13 +396,13 @@
       "date": "2026-12-19",
       "dow": "Sat",
       "spend": 6216.92,
-      "calls": 169,
+      "calls": 175,
       "instructs": 4,
-      "conv": 2.4,
+      "conv": 2.3,
       "cpi": 1554.23,
-      "offered": 166,
+      "offered": 172,
       "drops": 10,
-      "dropPct": 6.0,
+      "dropPct": 5.8,
       "staff": 4
     }
   ]
