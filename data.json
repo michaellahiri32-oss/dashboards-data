@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-19T16:32:08+00:00",
+  "updated": "2026-12-19T16:42:08+00:00",
   "period": {
     "day": "2026-12-19",
     "month": "2026-12"
@@ -19,8 +19,8 @@
       "id": "peter-brunker",
       "leadsToday": 0,
       "leadsMonth": 65,
-      "callsToday": 12,
-      "callsMonth": 1596,
+      "callsToday": 16,
+      "callsMonth": 1600,
       "windToday": 0,
       "windMonth": 11,
       "piToday": 0,
@@ -28,17 +28,17 @@
       "byMonth": {
         "2026-12": {
           "leads": 65,
-          "calls": 1596,
+          "calls": 1600,
           "wind": 11,
           "pi": 5,
           "weLeads": 11,
-          "weCalls": 136,
+          "weCalls": 140,
           "weWind": 0,
           "wePi": 0
         },
         "2026-11": {
           "leads": 107,
-          "calls": 2125,
+          "calls": 2126,
           "wind": 21,
           "pi": 6,
           "weLeads": 5,
@@ -78,7 +78,7 @@
         },
         "2026-07": {
           "leads": 26,
-          "calls": 224,
+          "calls": 223,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -90,7 +90,7 @@
       "byDay": {
         "2026-12-19": {
           "leads": 0,
-          "calls": 12,
+          "calls": 16,
           "wind": 0,
           "pi": 0
         },
@@ -244,7 +244,7 @@
         },
         "2026-07": {
           "leads": 28,
-          "calls": 254,
+          "calls": 252,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -398,7 +398,7 @@
         },
         "2026-07": {
           "leads": 32,
-          "calls": 236,
+          "calls": 234,
           "wind": 0,
           "pi": 0,
           "weLeads": 6,
@@ -546,7 +546,7 @@
         },
         "2026-07": {
           "leads": 28,
-          "calls": 306,
+          "calls": 304,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -688,7 +688,7 @@
         },
         "2026-07": {
           "leads": 20,
-          "calls": 204,
+          "calls": 203,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -830,7 +830,7 @@
         },
         "2026-07": {
           "leads": 38,
-          "calls": 293,
+          "calls": 292,
           "wind": 0,
           "pi": 0,
           "weLeads": 8,
