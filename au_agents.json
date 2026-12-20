@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T21:03:34Z",
-  "from": "2026-12-06",
-  "to": "2026-12-19",
+  "generated": "2026-12-20T08:03:39Z",
+  "from": "2026-12-07",
+  "to": "2026-12-20",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -978,6 +978,11 @@
   },
   "campaigns": {
     "Accident Management": {
+      "2026-12-20": {
+        "in": 5,
+        "ans": 2,
+        "aband": 3
+      },
       "2026-12-18": {
         "in": 15,
         "ans": 15,
@@ -1037,11 +1042,6 @@
         "in": 12,
         "ans": 9,
         "aband": 3
-      },
-      "2026-12-06": {
-        "in": 5,
-        "ans": 1,
-        "aband": 4
       }
     },
     "Alex Harrison": {
@@ -1099,6 +1099,18 @@
   },
   "queues": {
     "Accident Management": {
+      "2026-12-20": {
+        "ResolveClaimsGroup": {
+          "in": 3,
+          "ans": 0,
+          "aband": 3
+        },
+        "UK-Accident-Management": {
+          "in": 2,
+          "ans": 2,
+          "aband": 0
+        }
+      },
       "2026-12-18": {
         "WAClaimsGroupWALAW": {
           "in": 1,
@@ -1391,23 +1403,6 @@
           "in": 2,
           "ans": 0,
           "aband": 2
-        }
-      },
-      "2026-12-06": {
-        "UK-Accident-Management": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
-        },
-        "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
-          "in": 3,
-          "ans": 0,
-          "aband": 3
         }
       }
     },
