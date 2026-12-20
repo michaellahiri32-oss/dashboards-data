@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T12:33:24Z",
+  "generated": "2026-12-20T12:41:55Z",
   "from": "2026-09-01",
   "rows": [
     {
@@ -409,12 +409,12 @@
       "date": "2026-12-20",
       "dow": "Sun",
       "spend": null,
-      "calls": 1,
+      "calls": 2,
       "instructs": 0,
       "conv": 0.0,
       "cpi": null,
-      "offered": 1,
-      "drops": 1,
+      "offered": 2,
+      "drops": 2,
       "dropPct": 100.0,
       "staff": 0
     }
