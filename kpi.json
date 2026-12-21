@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:48:21Z",
+  "generated": "2026-12-21T13:51:58Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-21"
@@ -64,8 +64,8 @@
       "m": "2026-07",
       "label": "Jul 26",
       "instructs": 451,
-      "inbound": 5621,
-      "inbound_shift": 5780,
+      "inbound": 5620,
+      "inbound_shift": 5779,
       "abandons": 401,
       "spend": 247597.0,
       "weeks": [
@@ -97,8 +97,8 @@
           "start": "2026-07-13",
           "end": "2026-07-19",
           "instructs": 146,
-          "inbound": 1918,
-          "inbound_shift": 1924,
+          "inbound": 1917,
+          "inbound_shift": 1923,
           "abandons": 115,
           "spend": null
         },
@@ -339,7 +339,7 @@
       "m": "2026-11",
       "label": "Nov 26",
       "instructs": 450,
-      "inbound": 12163,
+      "inbound": 12164,
       "inbound_shift": 12251,
       "abandons": 1462,
       "spend": 328677.94,
@@ -383,8 +383,8 @@
           "start": "2026-11-16",
           "end": "2026-11-22",
           "instructs": 132,
-          "inbound": 4121,
-          "inbound_shift": 4162,
+          "inbound": 4122,
+          "inbound_shift": 4163,
           "abandons": 540,
           "spend": 99848.45
         },
@@ -395,7 +395,7 @@
           "end": "2026-11-29",
           "instructs": 87,
           "inbound": 3133,
-          "inbound_shift": 3171,
+          "inbound_shift": 3170,
           "abandons": 303,
           "spend": 60015.66
         },
@@ -416,8 +416,8 @@
       "m": "2026-12",
       "label": "Dec 26",
       "instructs": 258,
-      "inbound": 8691,
-      "inbound_shift": 8788,
+      "inbound": 8695,
+      "inbound_shift": 8792,
       "abandons": 352,
       "spend": 191519.97,
       "weeks": [
@@ -460,8 +460,8 @@
           "start": "2026-12-21",
           "end": "2026-12-21",
           "instructs": 0,
-          "inbound": 115,
-          "inbound_shift": 115,
+          "inbound": 119,
+          "inbound_shift": 119,
           "abandons": 2,
           "spend": 915.66
         }
