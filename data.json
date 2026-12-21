@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-21T14:51:59+00:00",
+  "updated": "2026-12-21T15:02:08+00:00",
   "period": {
     "day": "2026-12-21",
     "month": "2026-12"
@@ -78,7 +78,7 @@
         },
         "2026-07": {
           "leads": 23,
-          "calls": 185,
+          "calls": 184,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -185,8 +185,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 0,
       "leadsMonth": 51,
-      "callsToday": 38,
-      "callsMonth": 1674,
+      "callsToday": 39,
+      "callsMonth": 1675,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -194,7 +194,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 51,
-          "calls": 1674,
+          "calls": 1675,
           "wind": 6,
           "pi": 2,
           "weLeads": 4,
@@ -244,7 +244,7 @@
         },
         "2026-07": {
           "leads": 23,
-          "calls": 209,
+          "calls": 208,
           "wind": 0,
           "pi": 0,
           "weLeads": 2,
@@ -256,7 +256,7 @@
       "byDay": {
         "2026-12-21": {
           "leads": 0,
-          "calls": 38,
+          "calls": 39,
           "wind": 0,
           "pi": 0
         },
@@ -345,8 +345,8 @@
       "id": "daniel-gee",
       "leadsToday": 0,
       "leadsMonth": 45,
-      "callsToday": 41,
-      "callsMonth": 1406,
+      "callsToday": 42,
+      "callsMonth": 1407,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -354,7 +354,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 45,
-          "calls": 1406,
+          "calls": 1407,
           "wind": 6,
           "pi": 1,
           "weLeads": 2,
@@ -416,7 +416,7 @@
       "byDay": {
         "2026-12-21": {
           "leads": 0,
-          "calls": 41,
+          "calls": 42,
           "wind": 0,
           "pi": 0
         },
@@ -558,7 +558,7 @@
         },
         "2026-07": {
           "leads": 27,
-          "calls": 258,
+          "calls": 257,
           "wind": 0,
           "pi": 0,
           "weLeads": 10,
@@ -647,8 +647,8 @@
       "id": "gemma-stone",
       "leadsToday": 0,
       "leadsMonth": 40,
-      "callsToday": 39,
-      "callsMonth": 1399,
+      "callsToday": 40,
+      "callsMonth": 1400,
       "windToday": 0,
       "windMonth": 2,
       "piToday": 0,
@@ -656,7 +656,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 40,
-          "calls": 1399,
+          "calls": 1400,
           "wind": 2,
           "pi": 0,
           "weLeads": 0,
@@ -718,7 +718,7 @@
       "byDay": {
         "2026-12-21": {
           "leads": 0,
-          "calls": 39,
+          "calls": 40,
           "wind": 0,
           "pi": 0
         },
