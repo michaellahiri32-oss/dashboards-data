@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T16:18:41Z",
+  "generated": "2026-12-21T16:21:59Z",
   "range": {
     "from": "2026-06-09",
     "to": "2026-12-21"
@@ -64,8 +64,8 @@
       "m": "2026-07",
       "label": "Jul 26",
       "instructs": 451,
-      "inbound": 5620,
-      "inbound_shift": 5779,
+      "inbound": 5621,
+      "inbound_shift": 5780,
       "abandons": 401,
       "spend": 247597.0,
       "weeks": [
@@ -119,8 +119,8 @@
           "start": "2026-07-27",
           "end": "2026-07-31",
           "instructs": 68,
-          "inbound": 587,
-          "inbound_shift": 617,
+          "inbound": 588,
+          "inbound_shift": 618,
           "abandons": 13,
           "spend": null
         }
@@ -207,8 +207,8 @@
       "m": "2026-09",
       "label": "Sep 26",
       "instructs": 388,
-      "inbound": 1644,
-      "inbound_shift": 5298,
+      "inbound": 1645,
+      "inbound_shift": 5299,
       "abandons": 163,
       "spend": null,
       "weeks": [
@@ -240,8 +240,8 @@
           "start": "2026-09-14",
           "end": "2026-09-20",
           "instructs": 87,
-          "inbound": 307,
-          "inbound_shift": 1197,
+          "inbound": 308,
+          "inbound_shift": 1198,
           "abandons": 16,
           "spend": null
         },
@@ -416,8 +416,8 @@
       "m": "2026-12",
       "label": "Dec 26",
       "instructs": 259,
-      "inbound": 8760,
-      "inbound_shift": 8857,
+      "inbound": 8762,
+      "inbound_shift": 8859,
       "abandons": 353,
       "spend": 192112.52,
       "weeks": [
@@ -449,8 +449,8 @@
           "start": "2026-12-14",
           "end": "2026-12-20",
           "instructs": 59,
-          "inbound": 1974,
-          "inbound_shift": 2001,
+          "inbound": 1975,
+          "inbound_shift": 2002,
           "abandons": 45,
           "spend": 48145.97
         },
@@ -460,8 +460,8 @@
           "start": "2026-12-21",
           "end": "2026-12-21",
           "instructs": 1,
-          "inbound": 184,
-          "inbound_shift": 184,
+          "inbound": 185,
+          "inbound_shift": 185,
           "abandons": 3,
           "spend": 1508.21
         }
