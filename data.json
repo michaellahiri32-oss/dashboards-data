@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-22T09:12:02+00:00",
+  "updated": "2026-12-22T09:21:58+00:00",
   "period": {
     "day": "2026-12-22",
     "month": "2026-12"
@@ -48,7 +48,7 @@
         },
         "2026-10": {
           "leads": 61,
-          "calls": 893,
+          "calls": 894,
           "wind": 3,
           "pi": 1,
           "weLeads": 1,
@@ -185,8 +185,8 @@
       "id": "marlon-albohaithi",
       "leadsToday": 0,
       "leadsMonth": 53,
-      "callsToday": 2,
-      "callsMonth": 1694,
+      "callsToday": 3,
+      "callsMonth": 1695,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -194,7 +194,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 53,
-          "calls": 1694,
+          "calls": 1695,
           "wind": 6,
           "pi": 2,
           "weLeads": 4,
@@ -256,7 +256,7 @@
       "byDay": {
         "2026-12-22": {
           "leads": 0,
-          "calls": 2,
+          "calls": 3,
           "wind": 0,
           "pi": 0
         },
