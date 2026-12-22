@@ -1,6 +1,6 @@
 {
   "title": "UK Accident Management — Leads Tracker",
-  "updated": "2026-12-22T14:32:17+00:00",
+  "updated": "2026-12-22T14:42:06+00:00",
   "period": {
     "day": "2026-12-22",
     "month": "2026-12"
@@ -351,8 +351,8 @@
       "id": "daniel-gee",
       "leadsToday": 0,
       "leadsMonth": 45,
-      "callsToday": 25,
-      "callsMonth": 1448,
+      "callsToday": 26,
+      "callsMonth": 1449,
       "windToday": 0,
       "windMonth": 6,
       "piToday": 0,
@@ -360,7 +360,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 45,
-          "calls": 1448,
+          "calls": 1449,
           "wind": 6,
           "pi": 1,
           "weLeads": 2,
@@ -410,7 +410,7 @@
         },
         "2026-07": {
           "leads": 27,
-          "calls": 168,
+          "calls": 167,
           "wind": 0,
           "pi": 0,
           "weLeads": 6,
@@ -422,7 +422,7 @@
       "byDay": {
         "2026-12-22": {
           "leads": 0,
-          "calls": 25,
+          "calls": 26,
           "wind": 0,
           "pi": 0
         },
@@ -509,8 +509,8 @@
     {
       "name": "James Bridgwood",
       "id": "james-bridgwood",
-      "leadsToday": 0,
-      "leadsMonth": 42,
+      "leadsToday": 1,
+      "leadsMonth": 43,
       "callsToday": 17,
       "callsMonth": 1230,
       "windToday": 0,
@@ -519,7 +519,7 @@
       "piMonth": 5,
       "byMonth": {
         "2026-12": {
-          "leads": 42,
+          "leads": 43,
           "calls": 1230,
           "wind": 5,
           "pi": 5,
@@ -581,7 +581,7 @@
       },
       "byDay": {
         "2026-12-22": {
-          "leads": 0,
+          "leads": 1,
           "calls": 17,
           "wind": 0,
           "pi": 0
@@ -665,8 +665,8 @@
       "id": "gemma-stone",
       "leadsToday": 0,
       "leadsMonth": 40,
-      "callsToday": 26,
-      "callsMonth": 1441,
+      "callsToday": 27,
+      "callsMonth": 1442,
       "windToday": 0,
       "windMonth": 2,
       "piToday": 0,
@@ -674,7 +674,7 @@
       "byMonth": {
         "2026-12": {
           "leads": 40,
-          "calls": 1441,
+          "calls": 1442,
           "wind": 2,
           "pi": 0,
           "weLeads": 0,
@@ -724,7 +724,7 @@
         },
         "2026-07": {
           "leads": 17,
-          "calls": 138,
+          "calls": 137,
           "wind": 0,
           "pi": 0,
           "weLeads": 0,
@@ -736,7 +736,7 @@
       "byDay": {
         "2026-12-22": {
           "leads": 0,
-          "calls": 26,
+          "calls": 27,
           "wind": 0,
           "pi": 0
         },
