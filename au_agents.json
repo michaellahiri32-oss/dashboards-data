@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T08:53:13Z",
+  "generated": "2026-12-22T09:03:45Z",
   "from": "2026-12-09",
   "to": "2026-12-22",
   "agentNames": [
@@ -833,9 +833,9 @@
       "2026-12-22": {
         "logon": "13:17",
         "logonUk": "02:17",
-        "logoff": "17:59",
-        "logoffUk": "06:59",
-        "loggedMin": 282,
+        "logoff": "20:01",
+        "logoffUk": "09:01",
+        "loggedMin": 404,
         "breakMin": 0,
         "lunchMin": 0,
         "wrapMin": 1,
