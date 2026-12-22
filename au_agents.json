@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:23:18Z",
+  "generated": "2026-12-22T10:33:45Z",
   "from": "2026-12-09",
   "to": "2026-12-22",
   "agentNames": [
@@ -939,8 +939,8 @@
   "campaigns": {
     "Accident Management": {
       "2026-12-22": {
-        "in": 16,
-        "ans": 14,
+        "in": 17,
+        "ans": 15,
         "aband": 2
       },
       "2026-12-21": {
@@ -1061,8 +1061,8 @@
     "Accident Management": {
       "2026-12-22": {
         "Keep-Driving-INB": {
-          "in": 12,
-          "ans": 11,
+          "in": 13,
+          "ans": 12,
           "aband": 1
         },
         "ResolveClaimsGroup": {
