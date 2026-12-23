@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T20:53:12Z",
-  "from": "2026-12-09",
-  "to": "2026-12-22",
+  "generated": "2026-12-23T08:03:29Z",
+  "from": "2026-12-10",
+  "to": "2026-12-23",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -252,22 +252,47 @@
             "durMin": 4
           }
         ]
-      },
-      "2026-12-09": {
-        "logon": "08:52",
-        "logonUk": "21:52",
-        "logoff": "17:01",
-        "logoffUk": "06:01",
-        "loggedMin": 489,
-        "breakMin": 0,
-        "lunchMin": 0,
-        "wrapMin": 11,
-        "talkMin": 50,
-        "calls": 23,
-        "pauses": []
       }
     },
     "Andrew Aremu": {
+      "2026-12-23": {
+        "logon": "11:01",
+        "logonUk": "00:01",
+        "logoff": "19:02",
+        "logoffUk": "08:02",
+        "loggedMin": 481,
+        "breakMin": 73,
+        "lunchMin": 0,
+        "wrapMin": 5,
+        "talkMin": 28,
+        "calls": 35,
+        "pauses": [
+          {
+            "type": "Break",
+            "start": "12:27",
+            "startUk": "01:27",
+            "durMin": 4
+          },
+          {
+            "type": "Break",
+            "start": "13:41",
+            "startUk": "02:41",
+            "durMin": 31
+          },
+          {
+            "type": "Comfort break",
+            "start": "14:59",
+            "startUk": "03:59",
+            "durMin": 4
+          },
+          {
+            "type": "Break",
+            "start": "16:12",
+            "startUk": "05:12",
+            "durMin": 35
+          }
+        ]
+      },
       "2026-12-22": {
         "logon": "10:25",
         "logonUk": "23:25",
@@ -519,38 +544,6 @@
             "durMin": 24
           }
         ]
-      },
-      "2026-12-09": {
-        "logon": "10:54",
-        "logonUk": "23:54",
-        "logoff": "19:05",
-        "logoffUk": "08:05",
-        "loggedMin": 490,
-        "breakMin": 109,
-        "lunchMin": 0,
-        "wrapMin": 5,
-        "talkMin": 9,
-        "calls": 5,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "11:25",
-            "startUk": "00:25",
-            "durMin": 8
-          },
-          {
-            "type": "Break",
-            "start": "15:55",
-            "startUk": "04:55",
-            "durMin": 89
-          },
-          {
-            "type": "Comfort break",
-            "start": "17:55",
-            "startUk": "06:55",
-            "durMin": 12
-          }
-        ]
       }
     },
     "Daniel Storah": {
@@ -795,38 +788,6 @@
             "durMin": 30
           }
         ]
-      },
-      "2026-12-09": {
-        "logon": "09:00",
-        "logonUk": "22:00",
-        "logoff": "17:01",
-        "logoffUk": "06:01",
-        "loggedMin": 481,
-        "breakMin": 40,
-        "lunchMin": 30,
-        "wrapMin": 2,
-        "talkMin": 11,
-        "calls": 42,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "11:15",
-            "startUk": "00:15",
-            "durMin": 10
-          },
-          {
-            "type": "Lunch",
-            "start": "13:03",
-            "startUk": "02:03",
-            "durMin": 30
-          },
-          {
-            "type": "Break",
-            "start": "15:33",
-            "startUk": "04:33",
-            "durMin": 30
-          }
-        ]
       }
     },
     "Simon Warren": {
@@ -920,24 +881,16 @@
         "talkMin": 6,
         "calls": 3,
         "pauses": []
-      },
-      "2026-12-09": {
-        "logon": "12:28",
-        "logonUk": "01:28",
-        "logoff": "13:19",
-        "logoffUk": "02:19",
-        "loggedMin": 1491,
-        "breakMin": 0,
-        "lunchMin": 0,
-        "wrapMin": 1,
-        "talkMin": 16,
-        "calls": 8,
-        "pauses": []
       }
     }
   },
   "campaigns": {
     "Accident Management": {
+      "2026-12-23": {
+        "in": 45,
+        "ans": 35,
+        "aband": 10
+      },
       "2026-12-22": {
         "in": 17,
         "ans": 14,
@@ -997,11 +950,6 @@
         "in": 12,
         "ans": 10,
         "aband": 2
-      },
-      "2026-12-09": {
-        "in": 15,
-        "ans": 11,
-        "aband": 4
       }
     },
     "Alex Harrison": {
@@ -1049,16 +997,38 @@
         "in": 9,
         "ans": 9,
         "aband": 0
-      },
-      "2026-12-09": {
-        "in": 5,
-        "ans": 5,
-        "aband": 0
       }
     }
   },
   "queues": {
     "Accident Management": {
+      "2026-12-23": {
+        "ResolveClaimsGroup": {
+          "in": 9,
+          "ans": 7,
+          "aband": 2
+        },
+        "WAClaimsGroupWALAW": {
+          "in": 6,
+          "ans": 4,
+          "aband": 2
+        },
+        "Acc-Man-WA-Carcrashhelpline-IB": {
+          "in": 1,
+          "ans": 1,
+          "aband": 0
+        },
+        "Keep-Driving-INB": {
+          "in": 28,
+          "ans": 23,
+          "aband": 5
+        },
+        "WAclaimsgrou-Firths": {
+          "in": 1,
+          "ans": 0,
+          "aband": 1
+        }
+      },
       "2026-12-22": {
         "Keep-Driving-INB": {
           "in": 13,
@@ -1327,33 +1297,6 @@
           "ans": 1,
           "aband": 0
         }
-      },
-      "2026-12-09": {
-        "UK-Accident-Management": {
-          "in": 6,
-          "ans": 6,
-          "aband": 0
-        },
-        "WAClaimsGroupWALAW": {
-          "in": 3,
-          "ans": 0,
-          "aband": 3
-        },
-        "ResolveClaimsGroup": {
-          "in": 3,
-          "ans": 3,
-          "aband": 0
-        },
-        "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
-          "in": 2,
-          "ans": 2,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
-        }
       }
     },
     "Alex Harrison": {
@@ -1567,23 +1510,6 @@
         "ResolveClaimsGroup": {
           "in": 5,
           "ans": 5,
-          "aband": 0
-        },
-        "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
-        }
-      },
-      "2026-12-09": {
-        "ResolveClaimsGroup": {
-          "in": 2,
-          "ans": 2,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 2,
-          "ans": 2,
           "aband": 0
         },
         "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
