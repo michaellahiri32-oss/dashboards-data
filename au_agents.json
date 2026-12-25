@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T20:53:02Z",
-  "from": "2026-12-11",
-  "to": "2026-12-24",
+  "generated": "2026-12-25T08:03:21Z",
+  "from": "2026-12-12",
+  "to": "2026-12-25",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -204,26 +204,6 @@
             "start": "15:14",
             "startUk": "04:14",
             "durMin": 10
-          }
-        ]
-      },
-      "2026-12-11": {
-        "logon": "08:54",
-        "logonUk": "21:54",
-        "logoff": "17:00",
-        "logoffUk": "06:00",
-        "loggedMin": 487,
-        "breakMin": 11,
-        "lunchMin": 0,
-        "wrapMin": 8,
-        "talkMin": 93,
-        "calls": 21,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "12:01",
-            "startUk": "01:01",
-            "durMin": 11
           }
         ]
       }
@@ -466,26 +446,6 @@
             "durMin": 40
           }
         ]
-      },
-      "2026-12-11": {
-        "logon": "11:11",
-        "logonUk": "00:11",
-        "logoff": "19:11",
-        "logoffUk": "08:11",
-        "loggedMin": 481,
-        "breakMin": 57,
-        "lunchMin": 0,
-        "wrapMin": 3,
-        "talkMin": 4,
-        "calls": 8,
-        "pauses": [
-          {
-            "type": "Break",
-            "start": "15:55",
-            "startUk": "04:55",
-            "durMin": 57
-          }
-        ]
       }
     },
     "Daniel Storah": {
@@ -667,44 +627,6 @@
             "durMin": 29
           }
         ]
-      },
-      "2026-12-11": {
-        "logon": "08:43",
-        "logonUk": "21:43",
-        "logoff": "17:00",
-        "logoffUk": "06:00",
-        "loggedMin": 497,
-        "breakMin": 35,
-        "lunchMin": 29,
-        "wrapMin": 2,
-        "talkMin": 5,
-        "calls": 39,
-        "pauses": [
-          {
-            "type": "Comfort break",
-            "start": "12:21",
-            "startUk": "01:21",
-            "durMin": 3
-          },
-          {
-            "type": "Lunch",
-            "start": "13:01",
-            "startUk": "02:01",
-            "durMin": 29
-          },
-          {
-            "type": "Comfort break",
-            "start": "13:59",
-            "startUk": "02:59",
-            "durMin": 2
-          },
-          {
-            "type": "Break",
-            "start": "15:31",
-            "startUk": "04:31",
-            "durMin": 31
-          }
-        ]
       }
     },
     "Simon Warren": {
@@ -849,11 +771,6 @@
         "in": 1,
         "ans": 0,
         "aband": 1
-      },
-      "2026-12-11": {
-        "in": 10,
-        "ans": 8,
-        "aband": 2
       }
     },
     "Alex Harrison": {
@@ -891,11 +808,6 @@
         "in": 37,
         "ans": 36,
         "aband": 1
-      },
-      "2026-12-11": {
-        "in": 9,
-        "ans": 9,
-        "aband": 0
       }
     }
   },
@@ -1149,28 +1061,6 @@
           "ans": 0,
           "aband": 1
         }
-      },
-      "2026-12-11": {
-        "WAclaimsgrou-Firths": {
-          "in": 2,
-          "ans": 0,
-          "aband": 2
-        },
-        "WAClaimsGroupWALAW": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 5,
-          "ans": 5,
-          "aband": 0
-        },
-        "ResolveClaimsGroup": {
-          "in": 2,
-          "ans": 2,
-          "aband": 0
-        }
       }
     },
     "Alex Harrison": {
@@ -1351,28 +1241,6 @@
           "in": 4,
           "ans": 3,
           "aband": 1
-        }
-      },
-      "2026-12-11": {
-        "WAClaimsGroupWALAW": {
-          "in": 3,
-          "ans": 3,
-          "aband": 0
-        },
-        "Keep-Driving-INB": {
-          "in": 4,
-          "ans": 4,
-          "aband": 0
-        },
-        "Resolve-Law-Physio": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
-        },
-        "(no queue)": {
-          "in": 1,
-          "ans": 1,
-          "aband": 0
         }
       }
     }
