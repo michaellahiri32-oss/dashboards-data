@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T20:53:06Z",
-  "from": "2026-12-12",
-  "to": "2026-12-25",
+  "generated": "2026-12-26T08:03:22Z",
+  "from": "2026-12-13",
+  "to": "2026-12-26",
   "agentNames": [
     "Andrew Aremu",
     "Simon Warren",
@@ -766,11 +766,6 @@
         "in": 1,
         "ans": 0,
         "aband": 1
-      },
-      "2026-12-12": {
-        "in": 1,
-        "ans": 0,
-        "aband": 1
       }
     },
     "Alex Harrison": {
@@ -1050,13 +1045,6 @@
       },
       "2026-12-13": {
         "Acc-Man-NSW-Motoraccidenthelplineonline-IB": {
-          "in": 1,
-          "ans": 0,
-          "aband": 1
-        }
-      },
-      "2026-12-12": {
-        "ResolveClaimsGroup": {
           "in": 1,
           "ans": 0,
           "aband": 1
