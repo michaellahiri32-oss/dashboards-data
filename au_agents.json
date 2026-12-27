@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T09:23:07Z",
+  "generated": "2026-12-27T09:33:07Z",
   "from": "2026-12-14",
   "to": "2026-12-27",
   "agentNames": [
@@ -449,6 +449,19 @@
       }
     },
     "Daniel Storah": {
+      "2026-12-27": {
+        "logon": "20:31",
+        "logonUk": "09:31",
+        "logoff": "20:31",
+        "logoffUk": "09:31",
+        "loggedMin": 0,
+        "breakMin": 0,
+        "lunchMin": 0,
+        "wrapMin": 0,
+        "talkMin": 0,
+        "calls": 0,
+        "pauses": []
+      },
       "2026-12-24": {
         "logon": "17:53",
         "logonUk": "06:53",
