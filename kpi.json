@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T12:21:55Z",
+  "generated": "2027-01-01T12:31:53Z",
   "range": {
     "from": "2026-06-09",
     "to": "2027-01-01"
@@ -483,7 +483,7 @@
       "label": "Jan 27",
       "instructs": 0,
       "inbound": 0,
-      "inbound_shift": 4,
+      "inbound_shift": 5,
       "abandons": 0,
       "spend": 1.49,
       "weeks": [
@@ -494,7 +494,7 @@
           "end": "2027-01-01",
           "instructs": 0,
           "inbound": 0,
-          "inbound_shift": 4,
+          "inbound_shift": 5,
           "abandons": 0,
           "spend": 1.49
         }
